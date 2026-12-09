@@ -1,0 +1,923 @@
+<!doctype html>
+<html lang="eu" data-lang="eu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Lantegia · Orientabideak</title>
+<meta name="description" content="Paquete de trabajo de la Coordinación-EHU de Física para el profesorado de Bachillerato: estructura del examen de 2027, bases de trabajo, exámenes modelo y lecturas.">
+<script>(function(){var l;try{l=localStorage.getItem('lantegia-lang')}catch(e){}
+l=(l==='es')?'es':'eu';var d=document.documentElement;d.setAttribute('data-lang',l);d.lang=l;})();</script>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="assets/style.css?v=36c9afbe52">
+</head>
+<body data-title-eu="Lantegia · Orientabideak" data-title-es="Lantegia · Orientaciones">
+<header class="site-hd">
+  <div class="wrap hd-row">
+    <a class="logo" href="index.html">Lantegia <span><span class="l-eu" lang="eu">Fisika 2027</span><span class="l-es" lang="es">Física 2027</span></span></a>
+    <div class="lang" role="group" aria-label="Hizkuntza / Idioma">
+      <button type="button" data-set-lang="eu">EU</button><span aria-hidden="true">·</span><button type="button" data-set-lang="es">ES</button>
+    </div>
+  </div>
+  <nav class="wrap site-nav"><a href="index.html"><span class="l-eu" lang="eu">Hasiera</span><span class="l-es" lang="es">Inicio</span></a><a href="azterketa.html"><span class="l-eu" lang="eu">Azterketa</span><span class="l-es" lang="es">Examen</span></a><a href="orientabideak.html" class="on" aria-current="page"><span class="l-eu" lang="eu">Orientabideak</span><span class="l-es" lang="es">Orientaciones</span></a><a href="oinarriak.html"><span class="l-eu" lang="eu">Lan-oinarriak</span><span class="l-es" lang="es">Bases</span></a><a href="ereduak/index.html"><span class="l-eu" lang="eu">Ereduak</span><span class="l-es" lang="es">Modelos</span></a><a href="irakurgaiak.html"><span class="l-eu" lang="eu">Irakurgaiak</span><span class="l-es" lang="es">Lecturas</span></a><a href="iturriak.html"><span class="l-eu" lang="eu">Iturriak</span><span class="l-es" lang="es">Fuentes</span></a><a href="berriak.html"><span class="l-eu" lang="eu">Berriak</span><span class="l-es" lang="es">Noticias</span></a><a href="iruzkinak.html"><span class="l-eu" lang="eu">Iruzkinak</span><span class="l-es" lang="es">Comentarios</span></a></nav>
+</header>
+<div class="pv"><div class="wrap"><span class="l-eu" lang="eu">Lan-kopia, koordinatzaileek berrikusteko (abenduaren 15era arte): argitaratu gabeko ereduak ere ikusten dira. Ez da irakasleen webgunea.</span><span class="l-es" lang="es">Copia de trabajo para la revisión de los coordinadores (hasta el 15 de diciembre): se ven también los modelos no publicados. No es la web del profesorado.</span> <a href="#" onclick="try{localStorage.removeItem('lantegia-seen');sessionStorage.removeItem('lantegia-first')}catch(e){}location.reload();return false"><span class="l-eu" lang="eu">Oharra berriro erakutsi</span><span class="l-es" lang="es">Volver a mostrar el aviso</span></a></div></div>
+<div class="nb" id="nb" hidden>
+  <div class="wrap nb-row"><span class="nb-k"><i></i><span class="nb-c"></span></span><span class="nb-t"></span><a class="nb-go" href="eguneraketak.html"><span class="l-eu" lang="eu">Ikusi eguneraketak</span><span class="l-es" lang="es">Ver actualizaciones</span> →</a><button type="button" class="nb-x" aria-label="Itxi / Cerrar">×</button></div>
+</div>
+<script type="application/json" id="nb-data">{"items": [{"d": "2026-12-09", "h": "<span class=\"d\">9.12<\/span><span class=\"kd new\"><span class=\"l-eu\" lang=\"eu\">Berria<\/span><span class=\"l-es\" lang=\"es\">Nuevo<\/span><\/span> <span class=\"l-eu\" lang=\"eu\">Orri berria: irakasleen proposamenak<\/span><span class=\"l-es\" lang=\"es\">Página nueva: propuestas del profesorado<\/span>"}, {"d": "2026-12-09", "h": "<span class=\"d\">9.12<\/span><span class=\"kd new\"><span class=\"l-eu\" lang=\"eu\">Berria<\/span><span class=\"l-es\" lang=\"es\">Nuevo<\/span><\/span> <span class=\"l-eu\" lang=\"eu\">Orri berria: iruzkinak<\/span><span class=\"l-es\" lang=\"es\">Página nueva: comentarios<\/span>"}, {"d": "2026-12-09", "h": "<span class=\"d\">9.12<\/span><span class=\"kd new\"><span class=\"l-eu\" lang=\"eu\">Berria<\/span><span class=\"l-es\" lang=\"es\">Nuevo<\/span><\/span> <span class=\"l-eu\" lang=\"eu\">Ereduetan: nola eraldatu den<\/span><span class=\"l-es\" lang=\"es\">En los modelos: cómo se ha transformado<\/span>"}, {"d": "2026-12-09", "h": "<span class=\"d\">9.12<\/span><span class=\"kd upd\"><span class=\"l-eu\" lang=\"eu\">Eguneratua<\/span><span class=\"l-es\" lang=\"es\">Actualizado<\/span><\/span> <span class=\"l-eu\" lang=\"eu\">1. eredua: 2. problemaren irudia, marraztuta<\/span><span class=\"l-es\" lang=\"es\">Modelo 1: la figura del problema 2, dibujada<\/span>"}, {"d": "2026-11-13", "h": "<span class=\"d\">13.11<\/span><span class=\"kd new\"><span class=\"l-eu\" lang=\"eu\">Berria<\/span><span class=\"l-es\" lang=\"es\">Nuevo<\/span><\/span> <span class=\"l-eu\" lang=\"eu\">Berri berria: «Rethinking Physics Education in the Age of AI»: fisikaren irakaskuntza adimen artifizialaren garaian (IOP, azaroaren 19a)<\/span><span class=\"l-es\" lang=\"es\">Nueva noticia: «Rethinking Physics Education in the Age of AI»: la enseñanza de la física en la era de la inteligencia artificial (IOP, 19 de noviembre)<\/span>"}, {"d": "2026-10-30", "h": "<span class=\"d\">30.10<\/span><span class=\"kd new\"><span class=\"l-eu\" lang=\"eu\">Berria<\/span><span class=\"l-es\" lang=\"es\">Nuevo<\/span><\/span> <span class=\"l-eu\" lang=\"eu\">Berri berria: EDUGENIA: adimen artifiziala ikasgelan, genero-ikuspegitik<\/span><span class=\"l-es\" lang=\"es\">Nueva noticia: EDUGENIA: la inteligencia artificial en el aula, con perspectiva de género<\/span>"}, {"d": "2026-10-30", "h": "<span class=\"d\">30.10<\/span><span class=\"kd new\"><span class=\"l-eu\" lang=\"eu\">Berria<\/span><span class=\"l-es\" lang=\"es\">Nuevo<\/span><\/span> <span class=\"l-eu\" lang=\"eu\">Berri berria: OpenLab Science: fisikako laborategi birtual doakoa<\/span><span class=\"l-es\" lang=\"es\">Nueva noticia: OpenLab Science: un laboratorio virtual de física, gratuito<\/span>"}, {"d": "2026-10-29", "h": "<span class=\"d\">29.10<\/span><span class=\"kd new\"><span class=\"l-eu\" lang=\"eu\">Berria<\/span><span class=\"l-es\" lang=\"es\">Nuevo<\/span><\/span> <span class=\"l-eu\" lang=\"eu\">Kalkulagailua azterketan: USaPeko oharra<\/span><span class=\"l-es\" lang=\"es\">La calculadora en el examen: la nota de la USaP<\/span>"}, {"d": "2026-10-28", "h": "<span class=\"d\">28.10<\/span><span class=\"kd cor\"><span class=\"l-eu\" lang=\"eu\">Zuzenketa<\/span><span class=\"l-es\" lang=\"es\">Corrección<\/span><\/span> <span class=\"l-eu\" lang=\"eu\">1. eredua: enuntziatuetako zuzenketak<\/span><span class=\"l-es\" lang=\"es\">Modelo 1: correcciones de los enunciados<\/span>"}, {"d": "2026-10-28", "h": "<span class=\"d\">28.10<\/span><span class=\"kd upd\"><span class=\"l-eu\" lang=\"eu\">Eguneratua<\/span><span class=\"l-es\" lang=\"es\">Actualizado<\/span><\/span> <span class=\"l-eu\" lang=\"eu\">1. eredua: konstanteen taula berritua, eta puntu hamartarra gaztelaniaz<\/span><span class=\"l-es\" lang=\"es\">Modelo 1: tabla de constantes renovada, y punto decimal en castellano<\/span>"}, {"d": "2026-10-28", "h": "<span class=\"d\">28.10<\/span><span class=\"kd new\"><span class=\"l-eu\" lang=\"eu\">Berria<\/span><span class=\"l-es\" lang=\"es\">Nuevo<\/span><\/span> <span class=\"l-eu\" lang=\"eu\">Eguneraketak: webgunean aldatzen den guztia, datarekin<\/span><span class=\"l-es\" lang=\"es\">Actualizaciones: todo lo que cambia en la web, con su fecha<\/span>"}, {"d": "2026-10-19", "h": "<span class=\"d\">19.10<\/span><span class=\"kd new\"><span class=\"l-eu\" lang=\"eu\">Berria<\/span><span class=\"l-es\" lang=\"es\">Nuevo<\/span><\/span> <span class=\"l-eu\" lang=\"eu\">Berriak orria. Lehen berria: «Oscilaciones y ondas» lineako ikastaroa (RSEF-DEDF)<\/span><span class=\"l-es\" lang=\"es\">Página de Noticias. Primera noticia: curso en línea «Oscilaciones y ondas» (RSEF-DEDF)<\/span>"}, {"d": "2026-10-14", "h": "<span class=\"d\">14.10<\/span><span class=\"kd upd\"><span class=\"l-eu\" lang=\"eu\">Eguneratua<\/span><span class=\"l-es\" lang=\"es\">Actualizado<\/span><\/span> <span class=\"l-eu\" lang=\"eu\">Konstanteen taula: azterketak behar dituen konstante guztiak<\/span><span class=\"l-es\" lang=\"es\">Tabla de constantes: todas las constantes que necesita el examen<\/span>"}, {"d": "2026-10-14", "h": "<span class=\"d\">14.10<\/span><span class=\"kd new\"><span class=\"l-eu\" lang=\"eu\">Berria<\/span><span class=\"l-es\" lang=\"es\">Nuevo<\/span><\/span> <span class=\"l-eu\" lang=\"eu\">Orientabideak orria eta bileraren aktaren eranskina (PDF)<\/span><span class=\"l-es\" lang=\"es\">Página de Orientaciones y anexo al acta de la reunión (PDF)<\/span>"}, {"d": "2026-10-14", "h": "<span class=\"d\">14.10<\/span><span class=\"kd new\"><span class=\"l-eu\" lang=\"eu\">Berria<\/span><span class=\"l-es\" lang=\"es\">Nuevo<\/span><\/span> <span class=\"l-eu\" lang=\"eu\">Lantegia argitaratu da<\/span><span class=\"l-es\" lang=\"es\">Se publica el Lantegia<\/span>"}], "window": 14, "first_one": {"eu": "Berria webgunean", "es": "Novedad en la web"}, "first_many": {"eu": "{n} berri webgunean", "es": "{n} novedades en la web"}, "since_one": {"eu": "Aldaketa bat zure azken bisitaz geroztik", "es": "Un cambio desde tu última visita"}, "since_many": {"eu": "{n} aldaketa zure azken bisitaz geroztik", "es": "{n} cambios desde tu última visita"}, "more": {"eu": "eta beste {n}", "es": "y {n} más"}}</script>
+<main class="wrap">
+
+<section>
+  <div class="page-head"><div class="kick"><span class="l-eu" lang="eu">Fisikako <span class="tip coord" tabindex="0">EHU-Koordinazioa<span class="tip-box" role="tooltip">Koordinatzaileak: Asier Lopez-Eiguren eta J. M. Igartua · EHUko Fisika Saila</span></span></span><span class="l-es" lang="es"><span class="tip coord" tabindex="0">Coordinación-EHU<span class="tip-box" role="tooltip">Coordinadores: Asier Lopez-Eiguren y J. M. Igartua · Departamento de Física, EHU</span></span> de Física</span></div><h1><span class="l-eu" lang="eu">Fisikako <span class="tip coord" tabindex="0">EHU-Koordinazioaren<span class="tip-box" role="tooltip">Koordinatzaileak: Asier Lopez-Eiguren eta J. M. Igartua · EHUko Fisika Saila</span></span> orientabideak</span><span class="l-es" lang="es">Orientaciones de la <span class="tip coord" tabindex="0">Coordinación-EHU<span class="tip-box" role="tooltip">Coordinadores: Asier Lopez-Eiguren y J. M. Igartua · Departamento de Física, EHU</span></span> de Física</span></h1><p class="l-eu lede" lang="eu">Fisikako <span class="tip coord" tabindex="0">EHU-Koordinazioak<span class="tip-box" role="tooltip">Koordinatzaileak: Asier Lopez-Eiguren eta J. M. Igartua · EHUko Fisika Saila</span></span> bere egiten ditu orientabide hauek, 2027ko Unibertsitatera Sartzeko Probako Fisikaren erreferentzia gisa: konpetentzien trataera, oinarrizko jakintza bakoitzaren irismena (A1.a … D4.f irizpideak), zuzenketa-irizpide espezifikoak eta testuen zuzentasunaren balioespena. Euskarazko bertsioa <span class="tip coord" tabindex="0">EHU-Koordinazioaren<span class="tip-box" role="tooltip">Koordinatzaileak: Asier Lopez-Eiguren eta J. M. Igartua · EHUko Fisika Saila</span></span> itzulpena da; erreferentziako testua gaztelaniazkoa da.</p><p class="l-es lede" lang="es">La <span class="tip coord" tabindex="0">Coordinación-EHU<span class="tip-box" role="tooltip">Coordinadores: Asier Lopez-Eiguren y J. M. Igartua · Departamento de Física, EHU</span></span> de Física asume estas orientaciones como referencia de la prueba de Física de 2027: el tratamiento de las competencias, el alcance de cada saber básico (criterios A1.a … D4.f), los criterios de evaluación específicos y la valoración de la corrección de los textos. La versión en euskera es una traducción de la <span class="tip coord" tabindex="0">Coordinación-EHU<span class="tip-box" role="tooltip">Coordinadores: Asier Lopez-Eiguren y J. M. Igartua · Departamento de Física, EHU</span></span>; el texto de referencia es el castellano.</p></div>
+  <div class="actions"><a class="btn" href="pdf/anexo.pdf"><span class="l-eu" lang="eu">Deskargatu eranskina (PDF)</span><span class="l-es" lang="es">Descargar el anexo (PDF)</span></a><span class="foot"><span class="l-eu" lang="eu">Orientabide hauek bileraren aktaren eranskinaren 2. atala dira (PDFa, gaztelaniaz).</span><span class="l-es" lang="es">Estas orientaciones son la parte 2 del anexo al acta de la reunión (PDF, en castellano).</span></span></div>
+  <nav class="doc-toc l-eu" lang="eu"><a href="#competencialidad-eu">1. Konpetentzialtasuna</a><a href="#bloques-eu">2. Oinarrizko jakintzen blokeak</a><a href="#criterios-eu">3. Ebaluazio-irizpide espezifikoak eta balioespena</a><a href="#coherencia-eu">4. Koherentzia, kohesioa, zuzentasun gramatikala, lexikoa eta ortografikoa eta aurkezpena ebaluatzeko irizpideen aplikazioa</a></nav><nav class="doc-toc l-es" lang="es"><a href="#competencialidad">1. Competencialidad</a><a href="#bloques">2. Bloques de saberes básicos</a><a href="#criterios">3. Criterios de evaluación específicos</a><a href="#coherencia">4. Coherencia y corrección de los textos</a></nav>
+</section>
+<article class="doc l-eu" lang="eu">
+<h2 id="competencialidad-eu">1. Konpetentzialtasuna</h2>
+<p>Fisikako ariketaren (azterketaren) atal bateko galderak, gehienbat, oinarrizko jakintzen bloke bereko oinarrizko jakintzekin lotuta egongo dira. Hala ere, jakintza-bloke bati lotutako atal bateko galdera batek beste bloke bateko oinarrizko jakintza elemental bat eska dezake.</p>
+<p>Batxilergoko bigarren mailako Fisikan ebalua daitezkeen konpetentzia espezifikoak, 243/2022 Errege Dekretuan eta 76/2023 Dekretuan ezarriak, 1. taulan jaso dira. Konpetentzien ezaugarriak eta unibertsitatera sartzeko probarenak direla eta, <strong>konpetentzietako batzuk baino ezin dira ebaluatu Sartzeko Proben ariketan</strong>. 1. taulak ariketa honetan ebalua daitezkeen irizpideak adierazten ditu.</p>
+<p><strong>1. taula.</strong> Batxilergoko bigarren mailako Fisikako konpetentzia espezifikoen ebaluazio-irizpideak (76/2023 Dekretua) eta non ebaluatzen diren.</p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 77%" />
+<col style="width: 15%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: left;">Irizpidea</th>
+<th style="text-align: left;">Testua</th>
+<th style="text-align: left;">Non ebaluatzen den</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">1.2</td>
+<td style="text-align: left;">Problemak modu esperimentalean eta analitikoan ebaztea, fisikaren printzipioak, legeak eta teoriak erabiliz.</td>
+<td style="text-align: left;">Proban</td>
+</tr>
+<tr>
+<td style="text-align: left;">2.1</td>
+<td style="text-align: left;">Sistema naturalen bilakaera aztertzea eta ulertzea, fisikaren ereduak, legeak eta teoriak erabiliz.</td>
+<td style="text-align: left;">Proban</td>
+</tr>
+<tr>
+<td style="text-align: left;">2.2</td>
+<td style="text-align: left;">Problema orokorren soluzioak ondorioztatzea, egoera partikularrak eta egoera horiek zein aldagairen mende dauden aztertuz.</td>
+<td style="text-align: left;">Proban</td>
+</tr>
+<tr>
+<td style="text-align: left;">3.1</td>
+<td style="text-align: left;">Printzipio, lege eta teoria zientifikoak aplikatzea inguruko prozesu fisikoak kritikoki aztertzeko (adibidez, behatzen direnak eta hainbat komunikabidetan argitaratzen direnak), prozesu horiek sortzen dituzten kausak aztertuz, ulertuz eta azalduz.</td>
+<td style="text-align: left;">Proban</td>
+</tr>
+<tr>
+<td style="text-align: left;">3.2</td>
+<td style="text-align: left;">Aldagai fisikoen unitateak zorroztasunez erabiltzea hainbat unitate-sistematan, haien notazioa eta baliokidetasunak zuzen erabiliz, bai eta aldagai fisikoak erlazionatzen dituzten grafikoak behar bezala egitea eta interpretatzea ere, komunitate zientifiko osoarekiko komunikazio eraginkorra ahalbidetzeko.</td>
+<td style="text-align: left;">Proban</td>
+</tr>
+<tr>
+<td style="text-align: left;">3.3</td>
+<td style="text-align: left;">Emaitzak behar bezala adieraztea, lortutako soluzioak argudiatuz, planteatzen diren ariketak eta problemak ebaztean, egoera errealetan zein idealetan oinarrituta egon.</td>
+<td style="text-align: left;">Proban</td>
+</tr>
+<tr>
+<td style="text-align: left;">5.1</td>
+<td style="text-align: left;">Aldagai fisikoen arteko erlazioak lortzea, datu esperimentalak neurtuz eta tratatuz, erroreak zehaztuz eta adierazpen grafikoko sistemak erabiliz.</td>
+<td style="text-align: left;">Proban</td>
+</tr>
+</tbody>
+</table>
+<p>Fisikako ariketan ebalua daitezkeen konpetentzia espezifikoetarako, honako zehaztapen hauek hartuko dira kontuan (zehaztapen bakoitzari dagokion konpetentzia espezifikoaren zenbakia parentesi artean adierazten da).</p>
+<p><strong>Problema bat ebazteko moduari eta unitateei dagokienez:</strong></p>
+<ul>
+<li><strong>(1.2)</strong> Problema bat modu analitikoan ebazteak aljebraren erabilera adieraziko du: ekuazioak eta behar diren adierazpenak manipulatzea, balio ezezaguneko aldagai bat bakantzeko, balio numerikoak ordezkatu aurretik. <strong>Ebazpen sinbolikoa enuntziatuan berariaz eskatu bada edo erantzuna justifikatzeko erabili behar bada baino ez da beharrezkoa izango.</strong></li>
+<li><strong>(3.2)</strong> Enuntziatuetan erabiltzen diren eta erantzunetan eskatzen diren unitateak, oro har, Nazioarteko Sistemakoak izango dira. Hala ere, Fisikan ohikoak diren beste batzuk ere erabili eta eska daitezke, hala nola eguna, ordua eta minutua, unitate astronomikoa, gradu hirurogeitarra, dezibela, elektronvolta eta abar. Unitateak dituzten balio numerikoen unitateak erantzunetan idatzi beharko dira, baita enuntziatuetako datuak transkribatzean ere.</li>
+</ul>
+<p><strong>Galdera motari dagokionez:</strong></p>
+<ul>
+<li><strong>(3.1)</strong> Problema batek argitaratutako gertaerak aipatzen dituenean, edo komunikabide bateko testu bat erreproduzitzen edo transkribatzen denean, gertaera ahalik eta laburren deskribatuko da, eta, hala badagokio, erreproduzitutako edo transkribatutako testua problema ebazteko garrantzitsua dena izango da. Behatutako gertaerak eta hainbat komunikabidetan argitaratutakoak problema bat testuinguruan kokatzeko erabiltzen badira, testua laburra izango da, irakurtzeko denbora eta ariketari erantzuteko emandako denbora kontuan hartuta.</li>
+<li><strong>(3.2)</strong> Problema batek aldagai fisikoak erlazionatzen dituzten grafikoak aipatzen dituenean, grafiko bat aurkeztuko da, interpreta dadin. Eremu-lerroen eta lerro edo gainazal ekipotentzialen grafikoak, argi-izpien diagramak eta bi bektoreren batuketa grafikoa egitea oinarrizko jakintzen zehaztapenetan sartuta daude, eta ariketaren galderetan eska daiteke horiek egitea.</li>
+<li><strong>(5.1)</strong> Problema batek aldagai fisikoak erlazionatzen dituen grafiko bat egitea eskatzen badu, <strong>bi aldagairen gehienez 5 datu-bikoteri</strong> dagozkien puntuen adierazpen grafikoa izango da.</li>
+</ul>
+<h2 id="bloques-eu">2. Oinarrizko jakintzen blokeak</h2>
+<h3 id="a-campo-gravitatorio-eu">A. Eremu grabitatorioa</h3>
+<p><strong>A1.</strong> Masa-sistema batek sortutako eremu grabitatorioa kalkulu bektorialaren bidez zehaztea. Eremuan murgilduta dauden objektuen aldagai zinematikoen eta dinamikoen gaineko efektuak.</p>
+<ul>
+<li><ol type="a">
+<li>Distantzia jakin batera dauden bi masa puntualek elkarri egiten dioten grabitazio-indarraren forma bektoriala idaztea, eta masa puntual batek sortutako eremu grabitatorioarena. Gainezarmen-printzipioa ezagutzea, eta jakitea gorputz esferiko baten kanpoaldeko eremu grabitatorioa gorputzaren masaren berdina den eta haren zentroan kontzentratuta dagoen masa batek sortutako eremua bezalakoa dela.</li>
+</ol></li>
+<li><ol start="2" type="a">
+<li>Masa puntualen edo esferikoen eremu grabitatorioa zehaztea <strong>masa horiek dituen plano batean</strong>. Ulertzea planetak, ilargiak eta izarrak ez direla gorputz esferiko eta homogeneoak, baina halakotzat jotzen direla batxilergo-mailako kalkulu hurbilduetarako. Bi eremuren edo indarren batuketa bektorial grafikoa egitea paralelogramoaren erregelarekin, edo eremu edo indar gehiagorena, <strong>kalkulua erraz dezaketen simetriak badaude</strong>.</li>
+</ol></li>
+<li><ol start="3" type="a">
+<li>Eremu grabitatorio batean dagoen masa baten azelerazioa kalkulatzea eta zinematikako problemak ebaztea.</li>
+</ol></li>
+</ul>
+<p><strong>A2.</strong> Eremu grabitatorio batean dagoen objektu baten momentu angeluarra: kalkulua, indar zentralekin duen erlazioa eta haren kontserbazioaren aplikazioa objektuaren higiduraren azterketan.</p>
+<ul>
+<li><ol type="a">
+<li>Eremu grabitatorio batean higitzen ari den masa baten momentu angeluarra forma bektorialean definitzea. Eremu newtondarraren, eremu zentralaren eta eremu kontserbakorraren definizioak ezagutzea. Eremua zentrala bada momentu angeluarra kontserbatu egiten dela frogatzea.</li>
+</ol></li>
+<li><ol start="2" type="a">
+<li>Eremu grabitatorio zentral batean orbita eliptiko bat deskribatzen duen masa baten momentu angeluarraren kontserbazio-legea aplikatzea, eremua sortzen duen astrorainoko distantzia edo masaren abiadura puntu horietako batean zehazteko.</li>
+</ol></li>
+</ul>
+<p><strong>A3.</strong> Eremu grabitatorio baten eraginpean dagoen objektu baten energia mekanikoa: objektuak duen higidura mota ondorioztatzea, eta posizio, abiadura eta ibilbide mota batetik bestera egindako desplazamenduetan lana edo energia-balantzeak kalkulatzea.</p>
+<ul>
+<li><ol type="a">
+<li>Eremu grabitatorio baten eraginpean dagoen objektu baten energia mekanikoa zehaztea. Gorputz esferiko batek sortutako eremu grabitatorioaren kasuan, energiaren zeinuaren eta ibilbide motaren arteko erlazioa jakitea (itxia, zirkularra edo eliptikoa, edo hiperbolikoa). Jakitea energia mekanikoa zero bada ibilbidea parabolikoa dela.</li>
+</ol></li>
+<li><ol start="2" type="a">
+<li>Eremu grabitatorio baten barruan gorputz bat desplazatzean energia mekanikoak duen aldaketa kalkulatzea, gorputzak elkarrekintza grabitatorioa baino jasaten ez duenean, eta energiaren kontserbazio-legea aplikatzea satelite artifizialen eta zeruko gorputzen higidura orbitalari eta zunda baten ibilbide erradialari. Gorputz baten ihes-abiadura kalkulatzea energiaren kontserbazio-legea aplikatuz.</li>
+</ol></li>
+<li><ol start="3" type="a">
+<li>Gorputz baten abiadura orbitala ondorioztatzea, indar zentripetua erakarpen grabitatorioaren indarrarekin identifikatuz, eta abiadura hori orbitaren erradioarekin eta gorputzak inguratzen duen astroaren masarekin erlazionatuz. Orbita geoestazionarioen ezaugarriak kalkulatzea.</li>
+</ol></li>
+</ul>
+<p><strong>A4.</strong> Planeten higiduran betetzen diren legeak eta haien estrapolazioa sateliteen eta zeruko gorputzen higidurara.</p>
+<ul>
+<li><ol type="a">
+<li>Keplerren legeak enuntziatzea eta Newtonen dinamikaren legeekin duten erlazioa ulertzea.</li>
+</ol></li>
+<li><ol start="2" type="a">
+<li>Keplerren legeak aplikatzea planeten sateliteen edo beste eguzki-sistema batzuetako planeten orbita zirkularrei edo eliptikoei.</li>
+</ol></li>
+<li><ol start="3" type="a">
+<li>Keplerren legeak aplikatuz problemak ebaztea, periodoen edo abiadura orbitalen kalkulua edo orbitaren dimentsioak (erradio orbitala, orbita zirkularra bada, eta ardatzerdi nagusia, orbita eliptikoa bada) eskatzen dituztenak.</li>
+</ol></li>
+</ul>
+<p><strong>A5.</strong> Kosmologiaren eta astrofisikaren sarrera, eremu grabitatorioaren aplikazio gisa: fisikak objektu astronomikoen bilakaeran eta unibertsoaren ezagutzan duen inplikazioa, eta esparru horietako ikerketak industrian, teknologian, ekonomian eta gizartean duen eragina.</p>
+<ul>
+<li><ol type="a">
+<li>Big Bangaren teoria, unibertsoaren hedapena eta materia eta energia ilunak deskribatzea.</li>
+</ol></li>
+</ul>
+<p><em>Oharra:</em> Galdera bati testu bat idatziz erantzun behar zaionean, erantzun zuzena esaldi batekin edo testu labur batekin idazteko modukoa izan behar da. Beraz, sartzeko proben ariketan <strong>a irizpideari buruz baino ez da galdetuko. Ez da galdetuko fisikak objektu astronomikoen bilakaeran eta unibertsoaren ezagutzan duen inplikazioaz, ezta esparru horietako ikerketak industrian, teknologian, ekonomian edo gizartean duen eraginaz ere.</strong></p>
+<h3 id="b-campo-electromagnético-eu">B. Eremu elektromagnetikoa</h3>
+<p><strong>B1.</strong> Eremu elektrikoa eta magnetikoa: trataera bektoriala, eta eremu horien eraginpean dauden karga elektriko askeen aldagai zinematikoak eta dinamikoak zehaztea. Efektu horiek ageri diren fenomeno naturalak eta aplikazio teknologikoak.</p>
+<ul>
+<li><ol type="a">
+<li>Coulomben legea ezagutzea. Indarraren eta eremuaren kontzeptuak erlazionatzea, eremu elektrikoaren intentsitatearen eta karga elektrikoaren arteko erlazioa ezarriz.</li>
+</ol></li>
+<li><ol start="2" type="a">
+<li>Jakitea eremu elektrikoak eta magnetikoak eremu bektorialak direla. Eremu bat kalkulatzea gainezarmen-printzipioa aplikatuz. Bi eremuren edo indarren batuketa bektorial grafikoa egitea paralelogramoaren erregelarekin, edo eremu edo indar gehiagorena, <strong>kalkulua erraz dezaketen simetriak badaude</strong>.</li>
+</ol></li>
+<li><ol start="3" type="a">
+<li>Jakitea partikula baten karga eremu elektrikoaz biderkatuta partikularen gaineko indar elektrikoa lortzen dela. Karga elektrikoa duen partikula baten gaineko indarra kalkulatzea, pausagunean edo higiduran dagoela, eremu elektriko uniforme bat, eremu magnetiko uniforme bat edo eremu elektriko bat eta eremu magnetiko bat, <strong>uniformeak eta elkarren perpendikularrak</strong>, dauden eskualde batean. Eremu elektriko uniformea duen eskualde batean partikula kargatu baten ibilbide parabolikoa zehaztea. Lorentzen legea forma bektorialean erabiltzea. Eremu magnetiko uniformea duen eskualde batean karga elektrikoa duen partikularen ibilbide zirkularra zehaztea. Eskualde batean elkarren perpendikularrak diren eremu elektriko baten eta eremu magnetiko baten moduluen eta noranzkoen arteko erlazioa kalkulatzea, partikula kargatu baten ibilbidea zuzena izan dadin.</li>
+</ol></li>
+<li><ol start="4" type="a">
+<li>Eroale zuzen, infinitu eta paraleloen artean eta eremu magnetiko uniforme batean dagoen eroale zuzen baten gainean sortzen den indar magnetikoa aztertzea eta kalkulatzea.</li>
+</ol></li>
+</ul>
+<p><em>Oharra:</em> Galderak testuinguruan kokatzeko, eremu elektrikoak eta magnetikoak karga elektrikoa duten partikulen gainean dituzten efektuak ageri diren fenomeno naturalak eta aplikazio teknologikoak erabil daitezke.</p>
+<p><strong>B2.</strong> Eremu elektrikoaren intentsitatea karga-banaketa diskretuetan eta jarraituetan: eremu elektrikoaren fluxuaren kalkulua eta interpretazioa.</p>
+<ul>
+<li><ol type="a">
+<li>Jakitea eremu elektrikoak gainezarmen-printzipioa betetzen duela. Zenbait karga puntual dituen plano bateko puntu batean eremu elektrikoa kalkulatzea. Zenbait kargak puntu jakin batean sortutako eremu elektrikoa kalkulatzea, <strong>kalkulua erraz dezaketen simetriak badaude</strong>.</li>
+</ol></li>
+<li><ol start="2" type="a">
+<li>Gaussen legea gainazal itxi baterako enuntziatzea, eremu elektrikoaren fluxua eta barneko karga erlazionatuz. Gaussen legea ezagutzea eta aplikatzea, <strong>simetria esferikoa duten karga elektrikoaren banaketa uniformeek</strong> sortutako eremu elektrikoak kalkulatzeko.</li>
+</ol></li>
+</ul>
+<p><strong>B3.</strong> Karga estatikoen banaketa baten energia: potentzial elektriko desberdineko puntuen artean karga askeak desplazatzean aldatzen diren magnitudeak eta konstante irauten dutenak.</p>
+<ul>
+<li><ol type="a">
+<li>Lanaren definiziotik abiatuta, karga elektriko puntual bat beste batek sortutako eremu elektrikoan desplazatzean egiten den lana ondorioztatzea. Jakitea eremu elektrostatikoa kontserbakorra dela. Potentzial elektrikoa lanetik abiatuta definitzea.</li>
+</ol></li>
+<li><ol start="2" type="a">
+<li>Karga diskretu estatikoek sortutako potentzial elektrikoa kalkulatzea, banakako potentzialak batuz.</li>
+</ol></li>
+<li><ol start="3" type="a">
+<li>Zenbait karga diskretu estatikoz osatutako sistema baten energia kalkulatzea.</li>
+</ol></li>
+<li><ol start="4" type="a">
+<li>Potentzial-diferentzia erabiltzea eremu elektrikoak egindako lana edo kanpoko indar batek egindako lana kalkulatzeko, karga puntual bat eremu elektriko baten barruan desplazatzean, gainazal ekipotentzial batean zeharreko desplazamendua barne.</li>
+</ol></li>
+<li><ol start="5" type="a">
+<li>Karga elektrikoetarako energiaren kontserbazio-legea aplikatu behar den problemak ebaztea.</li>
+</ol></li>
+<li><ol start="6" type="a">
+<li>Gainazal ekipotentziala definitzea. Zeinu bereko eta aurkako zeinuko bi karga puntualen eremu-lerroak <strong>modu kualitatiboan</strong> irudikatzea grafikoki <strong>kargak dituen plano batean</strong>, bai eta gainazal ekipotentzialek plano horrekin dituzten ebakidura-lerroak ere. Eremu-lerroen grafikoak, gainazal ekipotentzialenak edo bienak interpretatzea.</li>
+</ol></li>
+</ul>
+<p><strong>B4.</strong> Korronte elektrikoa daramaten hariek hainbat konfigurazio geometrikotan sortutako eremu magnetikoak: zuzenak, espirak, solenoideak edo toroideak. Inguruan dauden karga elektriko askeekiko elkarrekintza.</p>
+<ul>
+<li><ol type="a">
+<li>Jakitea eremu magnetikoa magnitude bektoriala dela. Eremua kalkulatzea gainezarmen-printzipioa aplikatuz. Korronteek honako kasu hauetan sortutako eremuen orientazioa ezagutzea: (i) hari zuzen infinitua, eta hari zuzen infinitu, paralelo eta koplanarrak edo perpendikularrak; (ii) espira zirkularra eta espira zirkular zentrokideak <strong>(haien zentroetan soilik)</strong>; (iii) luzera infinituko solenoidea, luzera-unitateko <span class="math inline">n</span> espira dituena; (iv) luzera-unitateko <span class="math inline">n</span> espira dituen solenoide toroidala <strong>(solenoide toroidala osatzen duten espiren zentroak dauden zirkunferentziako puntuetan soilik)</strong>.</li>
+</ol></li>
+<li><ol start="2" type="a">
+<li>Lorentzen indarraren adierazpen bektoriala eta haren modulua ezagutzea. Jakitea eremu magnetiko uniforme baten barruan karga elektrikoa duen partikula baten ibilbidea zuzena, zirkularra edo helizoidala dela. Jakitea ibilbidearen forma hasierako abiadurak eremuarekiko duen orientazioak zehazten duela.</li>
+</ol></li>
+<li><ol start="3" type="a">
+<li>Problemak ebaztea <strong>ibilbide zirkularren kasuan</strong>.</li>
+</ol></li>
+</ul>
+<p><strong>B5.</strong> Karga-banaketa sinpleek, imanek eta korronte elektrikoa daramaten hariek hainbat konfigurazio geometrikotan sortutako eremu elektrikoaren eta magnetikoaren lerroak.</p>
+<ul>
+<li><ol type="a">
+<li>Karga puntual positibo baten, karga puntual negatibo baten eta dipolo baten eremu elektrikoaren lerroak ezagutzea, marraztea eta interpretatzea. Distantzia finitu batera dauden bi karga puntualen zeinuak eremu-lerroetatik abiatuta identifikatzen jakitea.</li>
+</ol></li>
+<li><ol start="2" type="a">
+<li>Iman iraunkor baten, Lurraren, eta hari zuzen infinitu batean, solenoide finitu batean eta solenoide infinitu batean dagoen korronte batek sortutako eremuen eremu magnetikoaren lerroak ezagutzea eta marraztea.</li>
+</ol></li>
+</ul>
+<p><strong>B6.</strong> Indar elektroeragilearen sorrera: motorren, sorgailuen eta transformadoreen funtzionamendua, fluxu magnetikoaren aldakuntza gertatzen den sistemetatik abiatuta.</p>
+<ul>
+<li><ol type="a">
+<li>Korronte elektrikoa igarotzen den espira angeluzuzen baten zatien gainean eragiten duten indarrak deskribatzea, eremu magnetiko egonkor eta uniforme baten barruan, korronte zuzeneko motor elektrikoen oinarri gisa.</li>
+</ol></li>
+<li><ol start="2" type="a">
+<li>Intentsitate konstanteko edo aldakorreko eremu uniforme baten fluxu magnetikoa balioestea, <strong>azalera ezaguneko edo erraz kalkulatzeko moduko</strong> gainazaletan zehar, gainazala finkoa zein aldakorra izan.</li>
+</ol></li>
+<li><ol start="3" type="a">
+<li>Faradayren legea enuntziatzea eta espira batean edo bobina lau batean sortzen den indar elektroeragilea kalkulatzea, eremuaren intentsitatea, espiraren azalera edo eremuak espiraren gainazalarekiko duen orientazioa aldatzen denean. Korronte induzituaren zirkulazio-noranzkoa zehaztea. Biraketa-ardatzarekiko perpendikularra den eremu magnetiko uniforme baten barruan biraka ari den espira batean edo bobina lau batean sortzen den indar elektroeragilea kalkulatzea, sorgailuen oinarri gisa.</li>
+</ol></li>
+<li><ol start="4" type="a">
+<li>Solenoide infinitu baten barneko eremu magnetikoa deskribatzea korronte elektrikoaren intentsitatea sinusoidalki aldatzen denean, bai eta ardatzarekiko perpendikularra den espira batean sortzen den indar elektroeragilea ere, transformadoreen oinarri gisa. Zirkuitu batetik bestera energia nola transferitzen den deskribatzea, haien artean kontaktu elektrikorik gabe.</li>
+</ol></li>
+</ul>
+<h3 id="c-vibraciones-y-ondas-eu">C. Bibrazioak eta uhinak</h3>
+<p><strong>C1.</strong> Higidura oszilakorra: gorputz oszilakor baten aldagai zinematikoak eta energiaren kontserbazioa sistema horietan.</p>
+<ul>
+<li><ol type="a">
+<li>Gorputz oszilakor baten higidura harmoniko sinplearen funtzio orokorra idaztea, eta haren parametroak (anplitudea, maiztasun angeluarra eta fasea) identifikatzea eta haien balioa ematea, higiduraren hasierako baldintzetatik abiatuta. Maiztasun angeluarraren, maiztasunaren eta oszilazio-periodoaren arteko erlazioa ezagutzea.</li>
+</ol></li>
+<li><ol start="2" type="a">
+<li>Higidura harmoniko sinplea deskribatzen duen gorputz baten posizioa, abiadura, azelerazioa eta energia zinetikoa, potentziala eta mekanikoa grafikoki irudikatzea.</li>
+</ol></li>
+<li><ol start="3" type="a">
+<li>Hookeren legea ezagutzea, bai eta oszilazio-maiztasunaren eta konstante elastikoaren arteko erlazioa ere, <strong>dimentsio bakarrean oszilatzen duen masa baten</strong> kasuan.</li>
+</ol></li>
+<li><ol start="4" type="a">
+<li>Malguki bati lotutako energia potentzial elastikoaren adierazpena jakitea, konstante elastikoaren eta elongazioaren funtzioan.</li>
+</ol></li>
+<li><ol start="5" type="a">
+<li>Jakitea higidura harmoniko sinplean konstantea dela masa oszilakorraren energia zinetikoaren eta hura oszilarazten duen malgukiaren energia potentzial elastikoaren batura. Energia horren kontserbazioa erabili behar den problemak ebaztea, <strong>plano horizontal batean oszilatzen duen masa baten</strong> kasuetan.</li>
+</ol></li>
+</ul>
+<p><strong>C2.</strong> Uhin-higidura: oszilazio-grafikoak posizioaren eta denboraren funtzioan, higidura hori deskribatzen duen uhin-ekuazioa eta higidura harmoniko sinplearekiko erlazioa. Naturako hainbat uhin-higidura mota.</p>
+<ul>
+<li><ol type="a">
+<li>Uhina zer den definitzea eta <strong>dimentsio bakarreko uhin-higidura</strong> baten deskribapen matematikoa ezagutzea, noranzko batean zein aurkakoan. Anplitudearen, uhin-zenbakiaren, uhin-luzeraren, periodoaren, maiztasun angeluarraren eta fasearen kontzeptuak ezagutzea, eta uhin-funtzioa parametroen balioetatik abiatuta idazten jakitea edo parametroak balio numerikoak dituen uhin-funtziotik abiatuta identifikatzen jakitea. Uhin baten hedapen-abiadura eta partikulen bibrazio-abiadura zehaztea.</li>
+</ol></li>
+<li><ol start="2" type="a">
+<li>Uhin-higiduraren parametroak identifikatzea, adierazpen grafiko bat emanda.</li>
+</ol></li>
+<li><ol start="3" type="a">
+<li>Uhin mekanikoen eta elektromagnetikoen motak sailkatzea eta deskribatzea (maiztasuna eta hedapen-abiadura). Zeharkako uhinak eta luzetarako uhinak definitzea.</li>
+</ol></li>
+</ul>
+<p><strong>C3.</strong> Uhin-fenomenoak: hainbat uhin-fenomeno eta haien aplikazioak agerian jartzen diren egoera eta testuinguru naturalak. Soinu-uhinak eta haien ezaugarriak. Uhinen propietateen aldaketak, igorlearen eta hartzailearen desplazamenduaren arabera.</p>
+<ul>
+<li><ol type="a">
+<li>Itsas uhinetan, uhin sismikoetan, soinuan eta argian perturbazio bereizgarria zein den identifikatzea, bai eta haien izaera (zeharkakoa edo luzetarakoa) eta nola sortzen diren ere.</li>
+</ol></li>
+<li><ol start="2" type="a">
+<li>Soinuaren bi ezaugarriren (intentsitatea eta tonua) eta haren propietate fisikoen (anplitudea eta maiztasuna) arteko erlazioa ezagutzea.</li>
+</ol></li>
+<li><ol start="3" type="a">
+<li>Dezibeletan adierazitako soinu-intentsitatearen mailaren eta soinuaren intentsitatearen arteko erlazio logaritmikoa identifikatzea. Uhin esferiko baten intentsitatea kalkulatzea, uhin-iturrirainoko distantziaren funtzioan.</li>
+</ol></li>
+<li><ol start="4" type="a">
+<li>Maiztasun jakin batez igorritako soinu-uhin baten itxurazko maiztasunaren adierazpena ezagutzea, iturria, behatzailea edo biak uhina hedatzen den ingurunean higitzen direnean (Doppler efektua), <strong>dimentsio bakarreko kasuan</strong>. Maiztasun-aldaketari eta abiadurei buruzko problemak ebaztea.</li>
+</ol></li>
+</ul>
+<p><strong>C4.</strong> Argiaren izaera: polemikak eta eztabaida historikoak. Argia uhin elektromagnetiko gisa. Espektro elektromagnetikoa.</p>
+<ul>
+<li><ol type="a">
+<li>Huygensen uhin-teoria ezagutzea, islapena eta errefrakzioa azaltzeko.</li>
+</ol></li>
+<li><ol start="2" type="a">
+<li>Youngen zirrikitu bikoitzeko esperimentua eta eztabaida historikoan izan zuen garrantzia ulertzea. Argi monokromatikoz egindako Youngen esperimentuaren emaitzak erabiltzea argiaren uhin-luzera kalkulatzeko.</li>
+</ol></li>
+<li><ol start="3" type="a">
+<li>Uhin elektromagnetiko baten uhin-funtzioa idaztea. Jakitea uhin elektromagnetiko batek hutsean duen hedapen-abiadura argiaren abiadura bera dela eta hutsaren permitibitate elektrikotik eta permeabilitate magnetikotik abiatuta kalkulatzen dela.</li>
+</ol></li>
+<li><ol start="4" type="a">
+<li>Espektro elektromagnetikoaren banda nagusiak aipatzea (gamma izpiak, X izpiak, erradiazio ultramorea, argi ikusgaia, erradiazio infragorria, mikrouhinak eta irrati-maiztasuna), uhin-luzeraren edo maiztasunaren arabera ordenatuta. Argi ikusgaiaren bandaren uhin-luzera maximoa eta minimoa jakitea, bai eta kolore hauen ordena ere, uhin-luzeraren edo maiztasunaren arabera: morea, anila, urdina, berdea, horia, laranja eta gorria.</li>
+</ol></li>
+</ul>
+<p><strong>C5.</strong> Irudien eraketa errefrakzio-indize desberdineko inguruneetan eta objektuetan. Sistema optikoak: lente meheak, ispilu lauak eta kurbatuak, eta haien aplikazioak.</p>
+<ul>
+<li><ol type="a">
+<li>Islapenaren eta errefrakzioaren legeak ezagutzea. Snellen legea eta errefrakzio-indizearen definizioa ezagutzea. Argi-izpi baten errefrakzioari eta islapen osoari buruzko problemak ebaztea.</li>
+</ol></li>
+<li><ol start="2" type="a">
+<li>Sistema optikoen objektu-fokua, irudi-fokua, foku-distantzia eta alboko handipena definitzea. DIN zeinu-irizpidea ezagutzea eta erabiltzea. Objektu baten eta lente meheek, ispilu lauek edo ispilu esferikoek eratzen duten haren irudiaren tamainari eta posizioari buruzko problemak ebaztea, Descartesen ekuazioak eta alboko handipenaren ekuazioa erabiliz.</li>
+</ol></li>
+<li><ol start="3" type="a">
+<li>Izpi nagusien ibilbidea trazatzea, lente meheek, ispilu lauek edo ispilu esferikoek eratzen duten objektu baten irudia zehazteko.</li>
+</ol></li>
+<li><ol start="4" type="a">
+<li>Teleskopio errefraktoreen, islatzaileen eta katadioptrikoen ezaugarri bereizgarriak deskribatzea. Galileoren teleskopioa osatzen duten lente meheen kokapena eta mota ezagutzea. Haren handipen angeluarra definitzea. Foku-distantziei eta handipen angeluarrari buruzko problemak ebaztea.</li>
+</ol></li>
+</ul>
+<h3 id="d-fisica-moderna-eu">D. Fisika erlatibista, kuantikoa, nuklearra eta partikulen fisika</h3>
+<p><strong>D1.</strong> Erlatibitate bereziaren oinarrizko printzipioak eta haien ondorioak: luzeraren uzkurdura, denboraren dilatazioa, energia eta masa erlatibistak.</p>
+<ul>
+<li><ol type="a">
+<li><em>Michelson-Morleyren esperimentuaren emaitza ulertzea.</em></li>
+</ol></li>
+<li><ol start="2" type="a">
+<li><em>Erlatibitate bereziaren oinarrizko postulatuak enuntziatzea.</em></li>
+</ol></li>
+<li><ol start="3" type="a">
+<li>Pausagunean dagoen beste behatzaile batekiko <strong>higidura zuzenean</strong> dagoen behatzaile batek neurtutako luzera edo denbora kalkulatzea, abiadura erlatibotik eta pausaguneko behatzaile horrek neurtutako luzeratik eta denboratik abiatuta, Lorentzen faktorearen adierazpena erabiliz. Luzeraren uzkurduraz eta denboraren dilatazioaz zergatik hitz egiten den justifikatzea.</li>
+</ol></li>
+<li><ol start="4" type="a">
+<li><em>Erlatibitate bereziaren teorian masaren kontzeptua jakitea, eta gorputz baten energia eta haren itxurazko masa erlazionatzen dituen ekuazioa ulertzea.</em></li>
+</ol></li>
+</ul>
+<p><strong>D2.</strong> Uhin-korpuskulu dualtasuna eta kuantizazioa: De Broglieren hipotesia eta efektu fotoelektrikoa. Denboran eta energian oinarrituta formulatutako ziurgabetasun-printzipioa.</p>
+<ul>
+<li><ol type="a">
+<li>Efektu fotoelektrikoa ezagutzea. Igorpen fotoelektrikoaren legeak enuntziatzea. Efektu fotoelektrikoaren ekuazioa argi monokromatikorako erabiltzea, igorpen fotoelektrikoari lotutako aldagairen baten balioa bakantzeko: argi intzidentearen uhin-luzera edo maiztasuna, atari-uhin-luzera edo atari-maiztasuna, erauzte-lana (edo lan-funtzioa), igorritako elektroien energia zinetiko edo abiadura maximoa. Balaztatze-potentzialaren kontzeptua ezagutzea eta problemak ebazteko erabiltzea.</li>
+</ol></li>
+<li><ol start="2" type="a">
+<li>Elektroien difrakzioaren fenomenoa ezagutzea.</li>
+</ol></li>
+<li><ol start="3" type="a">
+<li>De Broglieren hipotesia enuntziatzea eta jakitea elektroien difrakzioak eta efektu fotoelektrikoak uhin-korpuskulu dualtasunari buruzko hipotesi hori egiaztatzeko balio izan zutela. Partikulei lotutako uhin-luzerak kalkulatzea eta emaitzak aztertzea.</li>
+</ol></li>
+<li><ol start="4" type="a">
+<li>Ziurgabetasun-printzipioa ezagutzea. Heisenbergen indeterminazio-erlazioa aplikatzea (denborari eta energiari, edo posizioari eta momentuari edo abiadurari) magnitude baten ziurgabetasuna bestearen ziurgabetasunetik abiatuta kalkulatzeko. Jakitea isotopo erradioaktibo baten batez besteko bizitza nukleoaren egoera kitzikatuaren energiaren ziurgabetasunarekin lotuta dagoela.</li>
+</ol></li>
+</ul>
+<p><strong><em>D3.</em></strong> <em>Eredu estandarra partikulen fisikan. Oinarrizko partikulen sailkapenak. Oinarrizko elkarrekintzak, partikulen (bosoien) truke-prozesu gisa. Partikula-azeleragailuak.</em></p>
+<ul>
+<li><ol type="a">
+<li><em>Lau oinarrizko elkarrekintzak aipatzea. Jakitea eredu estandarrak hiru elkarrekintzaren trataera bateratzen duela, baina ez duela elkarrekintza grabitatorioa azaltzen. Jakitea partikulak fermioietan eta bosoietan sailkatzen direla. Jakitea materia osatzen duten fermioiak bi motatakoak direla (quarkak eta leptoiak). Jakitea bosoiak elkarrekintzen bitartekariak direla, eta fotoia, W bosoiak, Z bosoia, gluoia eta Higgsen bosoia direla.</em></li>
+</ol></li>
+<li><ol start="2" type="a">
+<li><em>Egitura atomikoa eta nuklearra deskribatzen jakitea, quarketan eta elektroietan duten osaeratik abiatuta.</em></li>
+</ol></li>
+<li><ol start="3" type="a">
+<li><em>Partikula-azeleragailu linealen eta zirkularren <strong>oinarrizko funtzionamenduaren</strong> ezaugarriak deskribatzea.</em></li>
+</ol></li>
+</ul>
+<p><strong>D4.</strong> Nukleo atomikoak eta isotopoen egonkortasuna. Erradioaktibitate naturala eta beste prozesu nuklear batzuk. Aplikazioak ingeniaritzaren, teknologiaren eta osasunaren arloetan.</p>
+<ul>
+<li><ol start="2" type="a">
+<li>Nukleo atomikoaren osaera ulertzea, zenbaki atomikoaren (Z) eta masa-zenbakiaren (A) bidez. Elementu bereko isotopoak bereiztea eta nomenklatura isotopikoa irakurtzen eta idazten jakitea.</li>
+</ol></li>
+<li><ol start="3" type="a">
+<li>Erradiazio mota nagusiak (alfa, beta eta gamma) bereiztea. Desintegrazio erradioaktiboaren ekuazioak formulatzea eta ebaztea, parte hartzen duten partikulak kontuan hartuta. Erradiazio ionizatzailearen efektu biologikoak eta izaki bizidunengan duen eragina ezagutzea.</li>
+</ol></li>
+<li><ol start="4" type="a">
+<li>Desintegrazio erradioaktiboaren legea ulertzea. Lagin baten aktibitatea, nukleo kopurua edo lagin baten masa kalkulatzea denboraren funtzioan. Elementu erradioaktibo baten batez besteko bizitza eta erdibizitza edo semidesintegrazio-periodoa definitzea. Desintegrazio erradioaktiboarekin lotutako problemak ebaztea, objektuen datazioa barne, lagin baten aktibitatearen aldaketan oinarrituta.</li>
+</ol></li>
+<li><ol start="5" type="a">
+<li>Nukleo atomiko baten masa-defektua eta lotura-energia definitzea. Nukleoi bakoitzeko lotura-energia masa-zenbakiaren funtzioan adierazten duen grafikoa interpretatzea eta egonkortasun nuklearrari buruzko ondorioak ateratzea.</li>
+</ol></li>
+<li><ol start="6" type="a">
+<li><em>Fisio nuklearra eta fusio nuklearra bereiztea, eta energia sortzeko dituzten abantailak eta eragozpenak aipatzea. Erradioterapian erabiltzen diren erradiazio ionizatzaileak eta partikula-erradiazioak ezagutzea.</em></li>
+</ol></li>
+</ul>
+<h2 id="criterios-eu">3. Ebaluazio-irizpide espezifikoak eta balioespena</h2>
+<p><strong>1. Galdera baten emaitza okerra izateak ez du eragin negatiborik izango ondorengo galderen puntuazioan.</strong></p>
+<p>Zuzentzaileen lana errazteko, ahal den guztietan eta egokia denean, enuntziatuak aurreko galderen emaitzarik behar ez izateko moduan idatziko dira. (Adibidez, galdera batean ingurune baten errefrakzio-indizea kalkulatu behar bada, ondorengo galdera batek beste ingurune bat aipatuko du, eta haren errefrakzio-indizea datu bat izango da). Aurreko galderen emaitzak behar direnean, galdera bat ikasleak aurkeztutako emaitzak erabiliz zuzenduko da, aurreko emaitza fisikoki zentzugabea denean izan ezik; kasu horretan, erantzun guztiak okerrak izango dira. (Adibidez, ikasle batek bat baino txikiagoa den errefrakzio-indize bat aurkezten badu galdera baten emaitza gisa, eta hurrengo galderarako behar badu, hurrengo galdera hori ere okerra izango da).</p>
+<p><strong>2. Erantzunak behar bezala justifikatuta egon behar dute.</strong></p>
+<p>Erantzun numerikoak problemaren planteamenduarekin eta soluzioaren kalkuluarekin justifikatzen dira. Erantzun kualitatiboak aplikatutako legea aipatuz edo erantzunera daraman arrazoibidea idatziz justifikatzen dira.</p>
+<p><strong>3. Galdera bakoitzean, honako akats hauetako bakoitzak 0.1 puntu kenduko ditu.</strong></p>
+<ul>
+<li><ol type="a">
+<li><strong>Unitate-akatsa:</strong> unitateak dituen magnitude fisiko baten unitaterik eza edo unitate okerrak, azterketa-orrira transkribatutako enuntziatuko datuetan eta azken emaitzan. Azken emaitzaren unitateak okerrak izango dira emaitza unitate jakin batzuetan edo unitate baten multiplo edo azpimultiplo batean eskatzen bada eta beste unitate batzuk edo beste multiplo edo azpimultiplo batzuk erabiltzen badira. Adibidez, emaitza bat milijouletan eskatzen bada, J-tan edo N m-tan adierazitako emaitzak okertzat joko dira. Ez da unitate-akatstzat hartuko ekuazio batean balio numerikoak ordezkatzean unitateak ez idaztea.</li>
+</ol></li>
+<li><ol start="2" type="a">
+<li><strong>Izaera bektorialaren akatsa:</strong> magnitude bektorial batean bektore-ikurrik ez jartzea, behin baino gehiagotan.</li>
+</ol></li>
+<li><ol start="3" type="a">
+<li><strong>Izaera eskalarraren akatsa:</strong> magnitude eskalar batean bektore-ikurra jartzea, behin baino gehiagotan.</li>
+</ol></li>
+<li><ol start="4" type="a">
+<li><strong>Biribiltze-akatsa:</strong> tarteko emaitza bat biribiltzea, balioa % 5 baino gehiago aldatzeko moduan.</li>
+</ol></li>
+<li><ol start="5" type="a">
+<li><strong>Aurrizkien akatsa:</strong> pikotik terara bitarteko aurrizkiak oker erabiltzea. Erabilera okerrak emaitza fisikoki zentzugabe bat ematen badu, kalkulatutako emaitza ez da ontzat emango.</li>
+</ol></li>
+<li><ol start="6" type="a">
+<li><strong>10en multiplo baten akatsa:</strong> emaitza ez da fisikoki zentzugabea, baina emaitzaren eta soluzioaren artean 10en multiplo den faktore bat dago.</li>
+</ol></li>
+<li><ol start="7" type="a">
+<li><strong>Datu baten transkripzio-akatsa:</strong> enuntziatuko datu bat oker transkribatzea. Emaitza ez da zuzentzat hartuko oker transkribatutako datuaren balioak ebazpena errazten duen aldaketa kualitatibo bat badakar edo emaitza fisikoki zentzugabe batera badarama.</li>
+</ol></li>
+</ul>
+<h2 id="coherencia-eu">4. Koherentzia, kohesioa, zuzentasun gramatikala, lexikoa eta ortografikoa eta aurkezpena ebaluatzeko irizpideen aplikazioa</h2>
+<p>534/2024 Errege Dekretuaren 13.10 artikuluak ezartzen du probako ariketetan idatzitako testuen koherentziari, kohesioari eta zuzentasun gramatikal, lexiko eta ortografikoari, bai eta haien aurkezpenari ere, dagokien balioespena ezin dela izan dagokion galderaren edo atazaren kalifikazioaren ehuneko 10 baino txikiagoa.</p>
+<ol type="1">
+<li>Galdera bati testu bat idatziz erantzun behar zaionean, erantzun zuzena esaldi batekin edo testu labur batekin idatz daiteke. Testu luzeak idaztea ez da Fisikako probaren ebaluazioaren helburu nagusia. 2027ko proban, <strong>1. eta 2. problemek bakarrik</strong>, 2.50 puntukoak biak eta konpetentzien bidez ebaluatuak, izan ditzakete testua idaztea eskatzen duten erantzunak dituzten galderak, eta problema bakoitzean galdera horiek gehienez 1.00 puntu batuko dute, galdera bakar batean edo zenbaitetan banatuta (adibidez, 0.50 puntu 1.00eko bi ataletako bakoitzean). <span class="math inline">p</span> puntuko testu-galdera batean, <span class="math inline">0.9\,p</span> puntu erantzunaren egiazkotasunari eta enuntziatuan eskatutakoarekiko egokitasunari esleituko zaizkio.</li>
+<li>Elkarrekin lotu beharreko argudio eta kontzeptu ugari idatzi beharrik gabe erantzun ahal izango da. Horregatik, koherentzia eta kohesioa erantzunaren egiazkotasuna eta enuntziatuarekiko egokitasuna balioesteko zuzenketa-irizpideen barruan balioetsiko dira.</li>
+<li>Testuaren zuzentasun lexikoa ere erantzunaren egiazkotasuna eta enuntziatuarekiko egokitasuna balioesteko zuzenketa-irizpideen bidez balioetsiko da, erantzun zuzena Fisikaren berezko lexikoa erabiliz idatzi behar baita, termino eta hiztegi espezifikoak erabiliz.</li>
+<li>Zuzentasun gramatikalari, zuzentasun ortografikoari eta erantzunaren aurkezpenari <span class="math inline">0.1\,p</span> puntu emango zaizkie, galderaren puntuazioaren % 10: 0.05 puntu 0.50eko galdera batean, eta 0.10 1.00eko batean. (Puntuazio hori da 534/2024 Errege Dekretuak ezartzen duen gutxienekoa). Problema batek bi testu-galdera baditu, araua bakoitzari bereiz aplikatzen zaio. Zuzentzaileek honako akats gramatikal eta ortografiko oinarrizko eta nabarmen hauek baino ez dituzte zenbatuko: subjektuaren eta aditzaren arteko komunztadurarik eza; azentuazio okerra (gaztelaniaz) eta gaizki idatzitako hitzak. <span class="math inline">0.1\,p</span> puntuak osorik emango dira erantzuna ulergarria bada, enuntziatuan eskatutakoari erantzuten badio eta gehienez hiru akats ortografiko edo gramatikal baditu (errepikatutako akats gramatikal edo ortografiko bat akats bakartzat zenbatuko da), nahiz eta haren edukia zuzena ez izan. Gainerako kasuetan ez da punturik emango. Unibertsitateko laguntza-zerbitzuak behar bereziak dituzten pertsonei (dislexia dutenei, adibidez) dagozkiela adierazten dituen azterketetan, ez dira berrikusiko zuzentasun gramatikala, zuzentasun ortografikoa eta aurkezpena. Erantzunaren edukia galderaren irizpide orokorrekin eta espezifikoekin zuzenduko da (zerotik <span class="math inline">0.9\,p</span> punturainoko balioespena izango du), eta lortutako puntuazioa <span class="math inline">10/9</span> zenbakiaz biderkatzean ateratzen dena izango da erantzunaren puntuazioa.</li>
+</ol>
+<p><strong>Aplikazio-adibidea.</strong> 2.50 puntuko problema bat, 1.00eko atal baten barruan 0.50 puntuko testu-galdera bat duena.</p>
+<p>Nazioarteko Espazio Estazioak (ISS), <span class="math inline">m = 4.2 \cdot 10^{5}\ \mathrm{kg}</span> masakoak, orbita gutxi gorabehera zirkular bat deskribatzen du, lurrazaletik <span class="math inline">h = 340\ \mathrm{km}</span>-ko batez besteko altueran. Hartu Lurra esferikotzat, <span class="math inline">R_T</span> erradiokoa eta <span class="math inline">M_T</span> masakoa (konstanteen taula), eta hartu infinitua energia potentzial grabitatorioaren jatorritzat.</p>
+<ul>
+<li><strong>a)</strong> Ondorioztatu, indar zentripetua erakarpen grabitatorioarekin identifikatuz, orbita zirkularrean dagoen satelite baten abiadura orbitalaren adierazpena, eta kalkulatu ISSren abiadura eta periodoa. <em>(1.00 puntu)</em></li>
+<li><strong>b1)</strong> Kalkulatu ISSk bere orbitan duen pisua eta haren energia mekanikoa. <em>(0.50 puntu)</em></li>
+<li><strong>b2)</strong> Azaldu zer esan nahi duen energia mekanikoaren zeinuak ISSren higidurarako. <em>(0.50 puntu; testu-galdera: 0.45 edukirako eta 0.05 testurako)</em></li>
+<li><strong>c)</strong> Aplikatu Keplerren hirugarren legea ISSri eta Ilargiari (<span class="math inline">d = 3.8 \cdot 10^{5}\ \mathrm{km}</span>), Ilargiaren periodo orbitala egunetan zehazteko, eta balioetsi ea emaitza hilabetearen iraupenarekin koherentea den. <em>(0.50 puntu)</em></li>
+</ul>
+<p>b1 atalaren emaitza, erreferentzia gisa: <span class="math inline">r = R_T + h = 6.71 \cdot 10^{6}\ \mathrm{m}</span> izanik, <span class="math inline">P = G M_T m / r^2 \approx 3.7 \cdot 10^{6}\ \mathrm{N}</span> eta <span class="math inline">E_m = -G M_T m / (2r) \approx -1.25 \cdot 10^{13}\ \mathrm{J}</span>.</p>
+<p>b2 atalari emandako lau erantzun eta haien kalifikazioa:</p>
+<ol type="1">
+<li><strong>Zuzena eta ondo idatzia.</strong> «Energia mekanikoa negatiboa da; horrek adierazten du ISS Lurraren eremu grabitatorioari lotuta dagoela: ez du infinituraino urruntzeko adina energia, eta orbita itxi bat deskribatzen du. Ihes egiteko, gutxienez <span class="math inline">1.25 \cdot 10^{13}\ \mathrm{J}</span> jaso beharko luke.» Eduki zuzena (0.45) eta akatsik gabeko testua (0.05): <strong>0.50</strong>.</li>
+<li><strong>Zuzena, lau akats dituena.</strong> «<em>Enerjia</em> mekanikoa negatiboa da; horrek adierazten du ISS Lurraren eremu grabitatorioari lotuta <em>daudela</em>: ez du infinituraino urruntzeko <em>aina</em> energia, eta <em>orvita</em> itxi bat deskribatzen du.» Akatsak: <em>daudela</em> (komunztadura) eta <em>enerjia</em>, <em>aina</em> eta <em>orvita</em> (gaizki idatzitako hitzak); lau dira, gehienez onartzen diren hiruak baino gehiago. Eduki zuzena (0.45); testua, 0: <strong>0.45</strong>.</li>
+<li><strong>Okerra, baina ondo idatzia.</strong> «Zeinu negatiboak adierazten du ISS energia mekanikoa galtzen ari dela; beraz, haren orbita txikitzen ari da, eta azkenean Lurrera eroriko da.» Edukia okerra da: zeinua energia-galera batekin nahasten du; orbitan energia mekanikoa kontserbatu egiten da, eta zeinuak adierazten du sistema lotuta dagoela (0). Testua ulergarria da, ez du akatsik, eta galdetzen denari erantzuten dio (0.05): <strong>0.05</strong>.</li>
+<li><strong>Okerra eta gaizki idatzia.</strong> «Zeinu negatiboak esan nahi du ISS beherantz <em>doazela</em>, grabitatea negatiboa delako, eta horregatik <em>enrgia</em> kendu egiten da eta <em>lurrea</em> <em>eroten</em> da.» Akatsak: <em>doazela</em> (komunztadura) eta <em>enrgia</em>, <em>lurrea</em> eta <em>eroten</em> (gaizki idatzitako hitzak); lau dira. Eduki okerra (0) eta testua, 0: <strong>0</strong>.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">b2 atalaren erantzuna</th>
+<th style="text-align: center;">Edukia (0.45)</th>
+<th style="text-align: center;">Testua (0.05)</th>
+<th style="text-align: center;">Guztira</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">1. Zuzena, ondo idatzia</td>
+<td style="text-align: center;">0.45</td>
+<td style="text-align: center;">0.05</td>
+<td style="text-align: center;">0.50</td>
+</tr>
+<tr>
+<td style="text-align: left;">2. Zuzena, lau akats</td>
+<td style="text-align: center;">0.45</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0.45</td>
+</tr>
+<tr>
+<td style="text-align: left;">3. Okerra, ondo idatzia</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0.05</td>
+<td style="text-align: center;">0.05</td>
+</tr>
+<tr>
+<td style="text-align: left;">4. Okerra, gaizki idatzia</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+</tr>
+</tbody>
+</table>
+<p>Bigarren kasuko ikasleak dislexia egiaztatua balu, testua ez litzateke berrikusiko: haren edukia, 0.45, <span class="math inline">10/9</span> zenbakiaz biderkatuta, 0.50 litzateke.</p>
+
+</article>
+<article class="doc l-es" lang="es">
+<h2 id="competencialidad">1. Competencialidad</h2>
+<p>Las preguntas de un apartado del ejercicio (examen) de Física estarán relacionadas mayoritariamente con los saberes básicos de un mismo bloque de saberes básicos. No obstante, una pregunta de un apartado relacionado con un bloque de saberes podría requerir un saber básico elemental de otro bloque.</p>
+<p>Las competencias específicas evaluables en el curso de Física de segundo de Bachillerato, establecidas en el RD 243/2022 y en el Decreto 76/2023 se reproducen en la Tabla 1. Por las características de las competencias y las de la prueba de acceso a la Universidad, <strong>solamente algunas de las competencias se pueden evaluar con el ejercicio de las Pruebas de acceso</strong>. La Tabla 1 señala los criterios evaluables en este ejercicio.</p>
+<p><strong>Tabla 1.</strong> Criterios de evaluación de las competencias específicas de Física de segundo de Bachillerato (Decreto 76/2023) y dónde se evalúan.</p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 77%" />
+<col style="width: 15%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: left;">Criterio</th>
+<th style="text-align: left;">Texto</th>
+<th style="text-align: left;">Se evalúa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">1.2</td>
+<td style="text-align: left;">Resolver problemas de manera experimental y analítica, utilizando principios, leyes y teorías de la física.</td>
+<td style="text-align: left;">En la prueba</td>
+</tr>
+<tr>
+<td style="text-align: left;">2.1</td>
+<td style="text-align: left;">Analizar y comprender la evolución de los sistemas naturales, utilizando modelos, leyes y teorías de la física.</td>
+<td style="text-align: left;">En la prueba</td>
+</tr>
+<tr>
+<td style="text-align: left;">2.2</td>
+<td style="text-align: left;">Inferir soluciones a problemas generales mediante el análisis de situaciones particulares y las variables de que dependen.</td>
+<td style="text-align: left;">En la prueba</td>
+</tr>
+<tr>
+<td style="text-align: left;">3.1</td>
+<td style="text-align: left;">Aplicar los principios, leyes y teorías científicas en el análisis crítico de procesos físicos del entorno, como los observados y los publicados en distintos medios de comunicación, analizando, comprendiendo y explicando las causas que los producen.</td>
+<td style="text-align: left;">En la prueba</td>
+</tr>
+<tr>
+<td style="text-align: left;">3.2</td>
+<td style="text-align: left;">Utilizar de manera rigurosa las unidades de las variables físicas en diferentes sistemas de unidades, empleando correctamente su notación y sus equivalencias, así como la elaboración e interpretación adecuada de gráficas que relacionan variables físicas, posibilitando una comunicación efectiva con toda la comunidad científica.</td>
+<td style="text-align: left;">En la prueba</td>
+</tr>
+<tr>
+<td style="text-align: left;">3.3</td>
+<td style="text-align: left;">Expresar de forma adecuada los resultados, argumentando las soluciones obtenidas, en la resolución de los ejercicios y problemas que se plantean, bien sea a través de situaciones reales o ideales.</td>
+<td style="text-align: left;">En la prueba</td>
+</tr>
+<tr>
+<td style="text-align: left;">5.1</td>
+<td style="text-align: left;">Obtener relaciones entre variables físicas, midiendo y tratando los datos experimentales, determinando los errores y utilizando sistemas de representación gráfica.</td>
+<td style="text-align: left;">En la prueba</td>
+</tr>
+</tbody>
+</table>
+<p>Para las competencias específicas evaluables en el ejercicio de Física se tendrán en cuenta las concreciones siguientes (el número de la competencia específica a la que se refiere cada concreción se indica entre paréntesis).</p>
+<p><strong>En relación con la forma de resolución de un problema y las unidades:</strong></p>
+<ul>
+<li><strong>(1.2)</strong> La resolución de un problema de manera analítica se referirá al uso de álgebra para manipular las ecuaciones y las expresiones necesarias para despejar una variable cuyo valor es desconocido antes de sustituir valores numéricos. <strong>La resolución simbólica solo será necesaria si se ha solicitado explícitamente en el enunciado o deba usarse para justificar la respuesta.</strong></li>
+<li><strong>(3.2)</strong> Las unidades usadas en los enunciados y solicitadas en las respuestas serán, en general, las del Sistema Internacional. Sin embargo, se podrán usar y solicitar otras de uso común en Física como día, hora y minuto, unidad astronómica, grado sexagesimal, decibelio, electronvoltio, … Las unidades de los valores numéricos que las tengan se deberán escribir en las respuestas y, también, en la transcripción de los datos de los enunciados.</li>
+</ul>
+<p><strong>En relación con el tipo de pregunta:</strong></p>
+<ul>
+<li><strong>(3.1)</strong> Cuando un problema haga referencia a hechos publicados o se reproduzca o transcriba un texto de un medio de comunicación, el hecho se describirá con la máxima concisión posible y, en su caso, el texto reproducido o transcrito será el relevante para la resolución del problema. Si los hechos observados y los publicados en distintos medios de comunicación se usan para contextualizar un problema, el texto será conciso atendiendo al tiempo de lectura y el concedido para responder el ejercicio.</li>
+<li><strong>(3.2)</strong> Cuando un problema haga referencia a gráficas que relacionan variables físicas, se presentará un gráfico para su interpretación. La elaboración de gráficos con líneas de campo, líneas o superficies equipotenciales, los diagramas de rayos de luz y la suma gráfica de dos vectores está incluida en las concreciones de los saberes básicos y podrá requerirse su elaboración en las preguntas del ejercicio.</li>
+<li><strong>(5.1)</strong> Si un problema requiere la realización de un gráfico que relacione variables físicas, se tratará de la representación gráfica de los puntos correspondientes a <strong>un máximo de 5 parejas de datos de dos variables</strong>.</li>
+</ul>
+<h2 id="bloques">2. Bloques de saberes básicos</h2>
+<h3 id="a-campo-gravitatorio">A. Campo gravitatorio</h3>
+<p><strong>A1.</strong> Determinación, a través del cálculo vectorial, del campo gravitatorio producido por un sistema de masas. Efectos sobre las variables cinemáticas y dinámicas de objetos inmersos en el campo.</p>
+<ul>
+<li><ol type="a">
+<li>Escribir la forma vectorial de la fuerza de gravitación que se ejercen dos masas puntuales separadas una cierta distancia y la del campo gravitatorio creado por una masa puntual. Conocer el principio de superposición y conocer que el campo gravitatorio en el exterior de un cuerpo esférico es como el campo creado por una masa igual a la del cuerpo concentrada en su centro.</li>
+</ol></li>
+<li><ol start="2" type="a">
+<li>Determinar el campo gravitatorio de masas puntuales o esféricas <strong>en un plano que las contiene</strong>. Comprender que los planetas, las lunas y las estrellas no son cuerpos esféricos y homogéneos, pero se supone que lo son para los cálculos aproximados a nivel de bachillerato. Realizar la suma gráfica vectorial de dos campos o fuerzas con la regla del paralelogramo o de más campos o fuerzas si <strong>existen simetrías que pueden simplificar el cálculo</strong>.</li>
+</ol></li>
+<li><ol start="3" type="a">
+<li>Calcular la aceleración de una masa en un campo gravitatorio y resolver problemas de cinemática.</li>
+</ol></li>
+</ul>
+<p><strong>A2.</strong> Momento angular de un objeto en un campo gravitatorio: cálculo, relación con las fuerzas centrales y aplicación de su conservación en el estudio de su movimiento.</p>
+<ul>
+<li><ol type="a">
+<li>Definir, en forma vectorial, el momento angular de una masa en movimiento en el seno de un campo gravitatorio. Conocer la definición de campo newtoniano, campo central y campo conservativo. Demostrar que el momento angular se conserva si el campo es central.</li>
+</ol></li>
+<li><ol start="2" type="a">
+<li>Aplicar la ley de conservación del momento angular de una masa que sigue una órbita elíptica en un campo gravitatorio central para determinar la distancia al astro que crea el campo o la velocidad de la masa en uno de esos puntos.</li>
+</ol></li>
+</ul>
+<p><strong>A3.</strong> Energía mecánica de un objeto sometido a un campo gravitatorio: deducción del tipo de movimiento que posee, cálculo del trabajo o los balances energéticos existentes en desplazamientos entre distintas posiciones, velocidades y tipos de trayectorias.</p>
+<ul>
+<li><ol type="a">
+<li>Determinar la energía mecánica de un objeto sometido a un campo gravitatorio. En el caso de un campo gravitatorio creado por un cuerpo esférico, saber la relación entre el signo de la energía y el tipo de trayectoria (cerrada, circular o elíptica, o hiperbólica). Saber que, si la energía mecánica es cero, la trayectoria es parabólica.</li>
+</ol></li>
+<li><ol start="2" type="a">
+<li>Calcular el cambio de energía mecánica al desplazar un cuerpo dentro de un campo gravitatorio sometido solo a la interacción gravitatoria, y aplicar la ley de conservación de la energía al movimiento orbital de satélites artificiales y cuerpos celestes y a la trayectoria radial de una sonda. Calcular la velocidad de escape de un cuerpo aplicando la ley de conservación de la energía.</li>
+</ol></li>
+<li><ol start="3" type="a">
+<li>Deducir la velocidad orbital de un cuerpo identificando la fuerza centrípeta con la fuerza de atracción gravitatoria, relacionándola con el radio de la órbita y la masa del cuerpo alrededor del cual orbita. Calcular las características de las órbitas geoestacionarias.</li>
+</ol></li>
+</ul>
+<p><strong>A4.</strong> Leyes que se verifican en el movimiento planetario y extrapolación al movimiento de satélites y cuerpos celestes.</p>
+<ul>
+<li><ol type="a">
+<li>Enunciar las leyes de Kepler y comprender su relación con las leyes de la dinámica de Newton.</li>
+</ol></li>
+<li><ol start="2" type="a">
+<li>Aplicar las leyes de Kepler a órbitas circulares o elípticas de satélites de planetas o de planetas de otros sistemas solares.</li>
+</ol></li>
+<li><ol start="3" type="a">
+<li>Resolver problemas aplicando las leyes de Kepler que involucren el cálculo de períodos o velocidades orbitales, o las dimensiones de la órbita (radio orbital si la órbita es circular y semieje mayor si la órbita es elíptica).</li>
+</ol></li>
+</ul>
+<p><strong>A5.</strong> Introducción a la cosmología y la astrofísica como aplicación del campo gravitatorio: implicación de la física en la evolución de objetos astronómicos, del conocimiento del universo y repercusión de la investigación en estos ámbitos en la industria, la tecnología, la economía y en la sociedad.</p>
+<ul>
+<li><ol type="a">
+<li>Describir la teoría del Big Bang, la expansión del universo, la materia y la energía oscuras.</li>
+</ol></li>
+</ul>
+<p><em>Nota:</em> Cuando una pregunta se deba responder con la producción de un texto, la respuesta correcta se debe poder redactar con una frase o un texto breve. Por tanto, en el ejercicio de las pruebas de acceso <strong>se preguntará solo sobre el criterio a. No se preguntará por la implicación de la física en la evolución de objetos astronómicos, el conocimiento del universo o la repercusión de la investigación en estos ámbitos en la industria, la tecnología, la economía o en la sociedad.</strong></p>
+<h3 id="b-campo-electromagnético">B. Campo electromagnético</h3>
+<p><strong>B1.</strong> Campos eléctrico y magnético: tratamiento vectorial, determinación de las variables cinemáticas y dinámicas de cargas eléctricas libres en presencia de estos campos. Fenómenos naturales y aplicaciones tecnológicas en los que se aprecian estos efectos.</p>
+<ul>
+<li><ol type="a">
+<li>Conocer la ley de Coulomb. Relacionar los conceptos de fuerza y campo, estableciendo la relación entre intensidad del campo eléctrico y carga eléctrica.</li>
+</ol></li>
+<li><ol start="2" type="a">
+<li>Saber que los campos eléctricos y magnéticos son campos vectoriales. Calcular un campo aplicando el principio de superposición. Realizar la suma gráfica vectorial de dos campos o fuerzas con la regla del paralelogramo o de más campos o fuerzas si <strong>existen simetrías que pueden simplificar el cálculo</strong>.</li>
+</ol></li>
+<li><ol start="3" type="a">
+<li>Conocer que la carga de una partícula multiplicada por el campo eléctrico da la fuerza eléctrica sobre la partícula. Calcular la fuerza sobre una partícula con carga eléctrica en reposo o en movimiento en una región donde hay un campo eléctrico uniforme, un campo magnético uniforme o un campo eléctrico y un campo magnético, <strong>uniformes y perpendiculares entre sí</strong>. Determinar la trayectoria parabólica de una partícula cargada en una región con un campo eléctrico uniforme. Usar la ley de Lorentz en forma vectorial. Determinar la trayectoria circular de la partícula con carga eléctrica en una región con un campo magnético uniforme. Calcular la relación entre los módulos y sentidos de un campo eléctrico y un campo magnético perpendiculares entre sí en una región para que la trayectoria de una partícula cargada sea rectilínea.</li>
+</ol></li>
+<li><ol start="4" type="a">
+<li>Analizar y calcular la fuerza magnética que se establece entre conductores rectilíneos, infinitos y paralelos y sobre un conductor rectilíneo en un campo magnético uniforme.</li>
+</ol></li>
+</ul>
+<p><em>Nota:</em> Fenómenos naturales y aplicaciones tecnológicas en las que se aprecien los efectos de los campos eléctrico y magnético sobre partículas con carga eléctrica se podrán usar para contextualizar las preguntas.</p>
+<p><strong>B2.</strong> Intensidad del campo eléctrico en distribuciones de cargas discretas y continuas: cálculo e interpretación del flujo de campo eléctrico.</p>
+<ul>
+<li><ol type="a">
+<li>Conocer que el campo eléctrico cumple el principio de superposición. Calcular el campo eléctrico en un punto de un plano que contiene varias cargas puntuales. Calcular el campo eléctrico creado por varias cargas en un punto dado cuando <strong>existen simetrías que pueden simplificar el cálculo</strong>.</li>
+</ol></li>
+<li><ol start="2" type="a">
+<li>Enunciar la ley de Gauss para una superficie cerrada relacionando el flujo de campo eléctrico y la carga interior. Conocer la ley de Gauss y aplicarla para calcular los campos eléctricos creados por <strong>distribuciones uniformes de carga eléctrica con simetría esférica</strong>.</li>
+</ol></li>
+</ul>
+<p><strong>B3.</strong> Energía de una distribución de cargas estáticas: magnitudes que se modifican y que permanecen constantes con el desplazamiento de cargas libres entre puntos de distinto potencial eléctrico.</p>
+<ul>
+<li><ol type="a">
+<li>Deducir a partir de la definición de trabajo, el trabajo realizado al desplazar una carga eléctrica puntual en el campo eléctrico creado por otra. Saber que el campo electrostático es conservativo. Definir el potencial eléctrico a partir del trabajo.</li>
+</ol></li>
+<li><ol start="2" type="a">
+<li>Calcular el potencial eléctrico creado por cargas discretas estáticas sumando los potenciales individuales.</li>
+</ol></li>
+<li><ol start="3" type="a">
+<li>Calcular la energía de un sistema de varias cargas discretas estáticas.</li>
+</ol></li>
+<li><ol start="4" type="a">
+<li>Usar la diferencia de potencial para calcular el trabajo realizado por el campo eléctrico o el trabajo realizado por una fuerza externa al desplazar una carga puntual dentro de un campo eléctrico, incluyendo el desplazamiento a lo largo de una superficie equipotencial.</li>
+</ol></li>
+<li><ol start="5" type="a">
+<li>Resolver problemas en los que haya que aplicar la ley de conservación de la energía para cargas eléctricas.</li>
+</ol></li>
+<li><ol start="6" type="a">
+<li>Definir superficie equipotencial. Representar gráficamente <strong>de manera cualitativa</strong> las líneas de campo de dos cargas puntuales del mismo signo y de signos opuestos <strong>en un plano que las contiene</strong> y las líneas intersección de las superficies equipotenciales con ese plano. Interpretar gráficos de líneas de campo, superficies equipotenciales o ambas.</li>
+</ol></li>
+</ul>
+<p><strong>B4.</strong> Campos magnéticos generados por hilos con corriente eléctrica en distintas configuraciones geométricas: rectilíneos, espiras, solenoides o toros. Interacción con cargas eléctricas libres presentes en su entorno.</p>
+<ul>
+<li><ol type="a">
+<li>Saber que el campo magnético es una magnitud vectorial. Calcular el campo aplicando el principio de superposición. Conocer la orientación de los campos creados por corrientes en: (i) hilo recto infinito e hilos rectos infinitos, paralelos y coplanares o perpendiculares; (ii) espira circular y espiras circulares concéntricas <strong>(solo en sus centros)</strong>; (iii) solenoide de longitud infinita y <span class="math inline">n</span> espiras por unidad de longitud; (iv) solenoide toroidal de <span class="math inline">n</span> espiras por unidad de longitud <strong>(solo en los puntos de la circunferencia sobre la que se encuentran los centros de las espiras que conforman el solenoide toroidal)</strong>.</li>
+</ol></li>
+<li><ol start="2" type="a">
+<li>Conocer la expresión vectorial de la fuerza de Lorentz y su módulo. Saber que la trayectoria de una partícula con carga eléctrica dentro de un campo magnético uniforme es recta, circular o helicoidal. Saber que la forma de la trayectoria está determinada por la orientación de la velocidad inicial con respecto al campo.</li>
+</ol></li>
+<li><ol start="3" type="a">
+<li>Resolver problemas <strong>para el caso de trayectorias circulares</strong>.</li>
+</ol></li>
+</ul>
+<p><strong>B5.</strong> Líneas de campo eléctrico y magnético producido por distribuciones de carga sencillas, imanes e hilos con corriente eléctrica en distintas configuraciones geométricas.</p>
+<ul>
+<li><ol type="a">
+<li>Conocer, dibujar e interpretar las líneas de campo eléctrico de una carga puntual positiva, una carga puntual negativa y de un dipolo. Saber identificar los signos de dos cargas puntuales separadas una distancia finita a partir de las líneas de campo.</li>
+</ol></li>
+<li><ol start="2" type="a">
+<li>Conocer y dibujar las líneas de campo magnético de un imán permanente, de la Tierra y de los campos creados por una corriente en un hilo recto infinito, en un solenoide finito y en un solenoide infinito.</li>
+</ol></li>
+</ul>
+<p><strong>B6.</strong> Generación de la fuerza electromotriz: funcionamiento de motores, generadores y transformadores a partir de sistemas donde se produce una variación del flujo magnético.</p>
+<ul>
+<li><ol type="a">
+<li>Describir las fuerzas que actúan sobre las partes de una espira rectangular por la que circula una corriente eléctrica, dentro de un campo magnético estacionario y uniforme como fundamento de los motores eléctricos de corriente continua.</li>
+</ol></li>
+<li><ol start="2" type="a">
+<li>Valorar el flujo de campo magnético de un campo uniforme de intensidad constante o variable a través de superficies <strong>de área conocida o fácil de calcular</strong>, ya sea fija o variable.</li>
+</ol></li>
+<li><ol start="3" type="a">
+<li>Enunciar la ley de Faraday y calcular la fuerza electromotriz en una espira o una bobina plana cuando cambia la intensidad del campo, el área de la espira o la orientación del campo en relación con la superficie de la espira. Determinar el sentido de circulación de la corriente inducida. Calcular la fuerza electromotriz en una espira o una bobina plana que gira dentro de un campo magnético uniforme perpendicular al eje de giro como fundamento de los generadores.</li>
+</ol></li>
+<li><ol start="4" type="a">
+<li>Describir el campo magnético en el interior de un solenoide infinito cuando la intensidad de la corriente eléctrica cambia sinusoidalmente y la fuerza electromotriz generada en una espira perpendicular al eje como fundamento de los transformadores. Describir la transferencia de energía de un circuito a otro sin contacto eléctrico entre ellos.</li>
+</ol></li>
+</ul>
+<h3 id="c-vibraciones-y-ondas">C. Vibraciones y ondas</h3>
+<p><strong>C1.</strong> Movimiento oscilatorio: variables cinemáticas de un cuerpo oscilante y conservación de energía en estos sistemas.</p>
+<ul>
+<li><ol type="a">
+<li>Escribir la función general del movimiento armónico simple de un cuerpo oscilante e identificar y dar valor a sus parámetros (amplitud, frecuencia angular y fase) a partir de las condiciones iniciales del movimiento. Conocer la relación entre frecuencia angular, frecuencia y período de oscilación.</li>
+</ol></li>
+<li><ol start="2" type="a">
+<li>Representar gráficamente la posición, velocidad, aceleración, energía cinética, potencial y mecánica de un cuerpo que describe un movimiento armónico simple.</li>
+</ol></li>
+<li><ol start="3" type="a">
+<li>Conocer la ley de Hooke y la relación entre la frecuencia de oscilación y la constante elástica de <strong>una masa que oscila en una dimensión</strong>.</li>
+</ol></li>
+<li><ol start="4" type="a">
+<li>Saber la expresión de la energía potencial elástica asociada a un muelle en función de la constante elástica y la elongación.</li>
+</ol></li>
+<li><ol start="5" type="a">
+<li>Conocer que la energía cinética de una masa oscilante más la energía potencial elástica del muelle que la hace oscilar es constante en el movimiento armónico simple. Resolver problemas que requieran usar la conservación de esta energía en los casos de <strong>una masa oscilante en un plano horizontal</strong>.</li>
+</ol></li>
+</ul>
+<p><strong>C2.</strong> Movimiento ondulatorio: gráficas de oscilación en función de la posición y del tiempo, ecuación de onda que lo describe y relación con el movimiento armónico simple. Distintos tipos de movimientos ondulatorios en la naturaleza.</p>
+<ul>
+<li><ol type="a">
+<li>Definir qué es una onda y conocer la descripción matemática de un <strong>movimiento ondulatorio unidimensional</strong> en un sentido o el contrario. Conocer los conceptos de amplitud, número de onda, longitud de onda, período, frecuencia angular y fase, y saber escribir la función de onda a partir de los valores de los parámetros o identificar los parámetros a partir de la función de onda con valores numéricos. Determinar la velocidad de propagación de una onda y la de vibración de las partículas.</li>
+</ol></li>
+<li><ol start="2" type="a">
+<li>Identificar parámetros del movimiento ondulatorio dada una representación gráfica.</li>
+</ol></li>
+<li><ol start="3" type="a">
+<li>Clasificar tipos de ondas mecánicas y electromagnéticas, y describirlas (frecuencia y velocidad de propagación). Definir ondas transversales y ondas longitudinales.</li>
+</ol></li>
+</ul>
+<p><strong>C3.</strong> Fenómenos ondulatorios: situaciones y contextos naturales en los que se ponen de manifiesto distintos fenómenos ondulatorios y aplicaciones. Ondas sonoras y sus cualidades. Cambios en las propiedades de las ondas en función del desplazamiento del emisor y receptor.</p>
+<ul>
+<li><ol type="a">
+<li>Identificar la perturbación característica en las ondas marinas, las ondas sísmicas, el sonido y la luz, su carácter transversal o longitudinal y su generación.</li>
+</ol></li>
+<li><ol start="2" type="a">
+<li>Reconocer la relación de dos cualidades del sonido (intensidad y tono) con sus propiedades físicas (amplitud y frecuencia).</li>
+</ol></li>
+<li><ol start="3" type="a">
+<li>Identificar la relación logarítmica entre el nivel de intensidad sonora en decibelios y la intensidad del sonido. Calcular la intensidad de una onda esférica en función de la distancia a la fuente de la onda.</li>
+</ol></li>
+<li><ol start="4" type="a">
+<li>Conocer la expresión de la frecuencia aparente de una onda sonora emitida con una frecuencia dada cuando la fuente, el observador o ambos se mueven en el medio por el que se propaga la onda (efecto Doppler) <strong>en el caso unidimensional</strong>. Resolver problemas sobre el cambio de frecuencia y las velocidades.</li>
+</ol></li>
+</ul>
+<p><strong>C4.</strong> Naturaleza de la luz: controversias y debates históricos. La luz como onda electromagnética. Espectro electromagnético.</p>
+<ul>
+<li><ol type="a">
+<li>Conocer la teoría ondulatoria de Huygens para explicar la reflexión y la refracción.</li>
+</ol></li>
+<li><ol start="2" type="a">
+<li>Entender la experiencia de Young de la doble rendija y su relevancia en el debate histórico. Usar los resultados de la experiencia de Young con luz monocromática para calcular la longitud de onda de la luz.</li>
+</ol></li>
+<li><ol start="3" type="a">
+<li>Escribir la función de onda de una onda electromagnética. Saber que la velocidad de propagación de una onda electromagnética en el vacío coincide con la velocidad de la luz y se calcula a partir de la permitividad eléctrica y la permeabilidad magnética del vacío.</li>
+</ol></li>
+<li><ol start="4" type="a">
+<li>Citar las bandas principales del espectro electromagnético (rayos gamma, rayos X, radiación ultravioleta, luz visible, radiación infrarroja, microondas y radiofrecuencia) ordenadas por longitud de onda o por frecuencia. Saber las longitudes de onda máxima y mínima de la banda de la luz visible y el orden por longitud de onda o por frecuencia de los colores violeta, añil, azul, verde, amarillo, naranja y rojo.</li>
+</ol></li>
+</ul>
+<p><strong>C5.</strong> Formación de imágenes en medios y objetos con distinto índice de refracción. Sistemas ópticos: lentes delgadas, espejos planos y curvos y sus aplicaciones.</p>
+<ul>
+<li><ol type="a">
+<li>Conocer las leyes de la reflexión y la refracción. Conocer la ley de Snell y la definición de índice de refracción. Resolver problemas sobre refracción de un rayo de luz y la reflexión total.</li>
+</ol></li>
+<li><ol start="2" type="a">
+<li>Definir foco objeto, foco imagen, distancia focal y aumento lateral de los sistemas ópticos. Conocer y usar el criterio de signos DIN. Resolver problemas en relación con el tamaño y posición de un objeto y su imagen formada por lentes delgadas, espejos planos o espejos esféricos usando las ecuaciones de Descartes y del aumento lateral.</li>
+</ol></li>
+<li><ol start="3" type="a">
+<li>Trazar la trayectoria de los rayos principales para determinar la imagen de un objeto formada por lentes delgadas, espejos planos o espejos esféricos.</li>
+</ol></li>
+<li><ol start="4" type="a">
+<li>Describir las características distintivas de los telescopios refractores, reflectores y catadióptricos. Conocer la disposición y el tipo de lentes delgadas que forman un telescopio de Galileo. Definir su aumento angular. Resolver problemas sobre las distancias focales y el aumento angular.</li>
+</ol></li>
+</ul>
+<h3 id="d-fisica-moderna">D. Física relativista, cuántica, nuclear y de partículas</h3>
+<p><strong>D1.</strong> Principios fundamentales de la Relatividad especial y sus consecuencias: contracción de la longitud, dilatación del tiempo, energía y masa relativistas.</p>
+<ul>
+<li><ol type="a">
+<li><em>Comprender el resultado del experimento de Michelson-Morley.</em></li>
+</ol></li>
+<li><ol start="2" type="a">
+<li><em>Enunciar los postulados básicos de la Relatividad especial.</em></li>
+</ol></li>
+<li><ol start="3" type="a">
+<li>Calcular la longitud o el tiempo medidos por un observador <strong>en movimiento rectilíneo</strong> respecto a otro en reposo a partir de la velocidad relativa y de la longitud y el tiempo medidos por este observador en reposo a partir de la expresión del factor de Lorentz. Justificar por qué se habla de la contracción de la longitud y la dilatación del tiempo.</li>
+</ol></li>
+<li><ol start="4" type="a">
+<li><em>Saber el concepto de masa dentro de la teoría de la Relatividad especial y comprender la ecuación que relaciona la energía de un cuerpo y su masa aparente.</em></li>
+</ol></li>
+</ul>
+<p><strong>D2.</strong> Dualidad onda-corpúsculo y cuantización: hipótesis de De Broglie y efecto fotoeléctrico. Principio de incertidumbre formulado en base al tiempo y la energía.</p>
+<ul>
+<li><ol type="a">
+<li>Conocer el efecto fotoeléctrico. Enunciar las leyes de la emisión fotoeléctrica. Usar la ecuación del efecto fotoeléctrico con luz monocromática para despejar el valor de alguna de las variables asociadas con la emisión fotoeléctrica: longitud de onda o frecuencia de la luz incidente, longitud de onda o frecuencia umbral, trabajo de extracción (o función de trabajo), energía cinética o velocidad máxima de los electrones emitidos. Conocer el concepto de potencial de frenado y usarlo en la resolución de problemas.</li>
+</ol></li>
+<li><ol start="2" type="a">
+<li>Conocer el fenómeno de la difracción de electrones.</li>
+</ol></li>
+<li><ol start="3" type="a">
+<li>Enunciar la hipótesis de De Broglie y saber que la difracción de electrones y el efecto fotoeléctrico sirvieron para verificar esta hipótesis sobre la dualidad onda-corpúsculo. Calcular las longitudes de onda asociadas a partículas y analizar los resultados.</li>
+</ol></li>
+<li><ol start="4" type="a">
+<li>Conocer el principio de incertidumbre. Aplicar la relación de indeterminación de Heisenberg (al tiempo y la energía o a la posición y el momento o la velocidad) para calcular la incertidumbre de una magnitud a partir de la incertidumbre de la otra. Saber que la vida media de un isótopo radiactivo está relacionada con la incertidumbre en la energía del estado excitado del núcleo.</li>
+</ol></li>
+</ul>
+<p><strong><em>D3.</em></strong> <em>Modelo estándar en la física de partículas. Clasificaciones de las partículas fundamentales. Las interacciones fundamentales como procesos de intercambio de partículas (bosones). Aceleradores de partículas.</em></p>
+<ul>
+<li><ol type="a">
+<li><em>Citar las cuatro interacciones fundamentales. Saber que el modelo estándar unifica el tratamiento de tres interacciones, pero no explica la interacción gravitatoria. Saber que las partículas se clasifican en fermiones y bosones. Saber que los fermiones que constituyen la materia son de dos tipos (quarks y leptones). Saber que los bosones median en las interacciones y son el fotón, los bosones W, el bosón Z, el gluon y el bosón de Higgs.</em></li>
+</ol></li>
+<li><ol start="2" type="a">
+<li><em>Saber describir la estructura atómica y nuclear a partir de su composición en quarks y electrones.</em></li>
+</ol></li>
+<li><ol start="3" type="a">
+<li><em>Describir las características de <strong>funcionamiento elemental</strong> de los aceleradores de partículas lineales y circulares.</em></li>
+</ol></li>
+</ul>
+<p><strong>D4.</strong> Núcleos atómicos y estabilidad de isótopos. Radiactividad natural y otros procesos nucleares. Aplicaciones en los campos de la ingeniería, la tecnología y la salud.</p>
+<ul>
+<li><ol start="2" type="a">
+<li>Comprender la constitución del núcleo atómico en términos de número atómico (Z) y número másico (A). Distinguir isótopos de un mismo elemento y saber leer y escribir con la nomenclatura isotópica.</li>
+</ol></li>
+<li><ol start="3" type="a">
+<li>Distinguir los principales tipos de radiaciones (alfa, beta y gamma). Formular y resolver ecuaciones de desintegración radiactiva considerando las partículas involucradas. Conocer los efectos biológicos de la radiación ionizante y su impacto en los seres vivos.</li>
+</ol></li>
+<li><ol start="4" type="a">
+<li>Comprender la ley de desintegración radiactiva. Calcular la actividad de una muestra, el número de núcleos o la masa de una muestra en función del tiempo. Definir vida media y semivida o periodo de semidesintegración de un elemento radioactivo. Resolver problemas relacionados con la desintegración radioactiva, incluyendo la datación de objetos por el cambio de actividad de una muestra.</li>
+</ol></li>
+<li><ol start="5" type="a">
+<li>Definir el defecto de masa y la energía de enlace de un núcleo atómico. Interpretar la gráfica de la energía de enlace por nucleón en función del número másico y extraer conclusiones sobre la estabilidad nuclear.</li>
+</ol></li>
+<li><ol start="6" type="a">
+<li><em>Distinguir entre fisión y fusión nuclear, citar ventajas e inconvenientes en la generación de energía. Conocer las radiaciones ionizantes y de partículas en radioterapia.</em></li>
+</ol></li>
+</ul>
+<h2 id="criterios">3. Criterios de evaluación específicos y valoración</h2>
+<p><strong>1. La incorrección del resultado de una pregunta no influirá negativamente en la puntuación de preguntas posteriores.</strong></p>
+<p>Para facilitar la labor de los correctores, siempre que sea posible y pertinente, los enunciados se redactarán de manera que no se requieran resultados de preguntas anteriores. (Por ejemplo, si en una pregunta se debe calcular el índice de refracción de un medio, una pregunta posterior hará referencia a otro medio cuyo índice de refracción será un dato). Cuando se requieran los resultados de preguntas anteriores, una pregunta se corregirá usando los resultados presentados por el alumno, salvo que el resultado anterior sea físicamente absurdo, en cuyo caso todas las respuestas serán incorrectas. (Por ejemplo, si un alumno presenta un índice de refracción inferior a uno como resultado de una pregunta y lo necesita para la siguiente pregunta, ésta también será incorrecta).</p>
+<p><strong>2. Las respuestas deben estar debidamente justificadas.</strong></p>
+<p>Las respuestas numéricas se justifican con el planteamiento del problema y el cálculo de la solución. Las respuestas cualitativas se justifican mencionando la ley aplicada o redactando el razonamiento que conduce a la respuesta.</p>
+<p><strong>3. En cada pregunta, cada uno de los siguientes errores restará 0.1 puntos.</strong></p>
+<ul>
+<li><ol type="a">
+<li><strong>Error de unidades:</strong> ausencia o incorrección de las unidades de una magnitud física que las tenga en los datos del enunciado transcritos a la hoja del examen, y en el resultado final. Las unidades del resultado final serán incorrectas si se solicita el resultado en unas unidades concretas, o en un múltiplo o un submúltiplo de una unidad, y se utilizan otras unidades u otros múltiplos o submúltiplos. Por ejemplo, si se solicita un resultado en milijulios, los resultados que se expresen en J o N m se considerarán incorrectos. No se considerará un error de unidades la omisión de las unidades al sustituir valores numéricos en una ecuación.</li>
+</ol></li>
+<li><ol start="2" type="a">
+<li><strong>Error del carácter vectorial:</strong> ausencia del símbolo de vector en una magnitud vectorial más de una vez.</li>
+</ol></li>
+<li><ol start="3" type="a">
+<li><strong>Error del carácter escalar:</strong> presencia del símbolo de vector en una magnitud escalar más de una vez.</li>
+</ol></li>
+<li><ol start="4" type="a">
+<li><strong>Error de redondeo:</strong> redondear un resultado intermedio que suponga una modificación del valor en más de un 5 %.</li>
+</ol></li>
+<li><ol start="5" type="a">
+<li><strong>Error por los prefijos:</strong> uso incorrecto de los prefijos desde pico hasta tera. Si el uso incorrecto da lugar a un resultado físicamente absurdo, el resultado calculado no se dará por bueno.</li>
+</ol></li>
+<li><ol start="6" type="a">
+<li><strong>Error por un múltiplo de 10:</strong> el resultado no es físicamente absurdo, pero difiere de la solución por un factor múltiplo de 10.</li>
+</ol></li>
+<li><ol start="7" type="a">
+<li><strong>Error de transcripción de un dato:</strong> dato del enunciado transcrito erróneamente. El resultado no se considerará correcto si el valor del dato transcrito erróneamente implica un cambio cualitativo que simplifique la resolución o conduzca a un resultado físicamente absurdo.</li>
+</ol></li>
+</ul>
+<h2 id="coherencia">4. Aplicación de los criterios de coherencia, cohesión, corrección gramatical, léxica, ortográfica y su presentación</h2>
+<p>El artículo 13.10 del RD 534/2024 establece que la valoración correspondiente a la coherencia, la cohesión, la corrección gramatical, léxica y ortográfica de los textos producidos en los ejercicios de la prueba, así como su presentación, no podrá ser inferior a un 10 por ciento de la calificación de la correspondiente pregunta o tarea.</p>
+<ol type="1">
+<li>Cuando una pregunta se deba responder con la producción de un texto, la respuesta correcta se podrá redactar con una frase o un texto breve. La producción de textos extensos no es el objeto principal de la evaluación de la prueba de Física. En la prueba de 2027 <strong>solo los problemas 1 y 2</strong>, de 2.50 puntos cada uno y evaluados por competencias, podrán incluir preguntas con respuestas que requieran producción de texto, y en cada uno de ellos estas preguntas sumarán como máximo 1.00 punto, en una sola pregunta o repartido en varias (por ejemplo, 0.50 puntos en cada uno de los dos apartados de 1.00). En una pregunta de texto de puntuación <span class="math inline">p</span> se asignarán <span class="math inline">0.9\,p</span> puntos por la veracidad y la adecuación de la respuesta a lo solicitado en el enunciado.</li>
+<li>Se podrá responder sin necesidad de redactar múltiples argumentos y conceptos que deban entrelazarse. Por ello, la coherencia y la cohesión se valorarán dentro de los criterios de corrección por la veracidad y adecuación de la respuesta al enunciado.</li>
+<li>La corrección léxica del texto también quedará valorada con los criterios de corrección por la veracidad y adecuación de la respuesta al enunciado ya que la respuesta correcta se debe redactar usando el léxico propio de la Física, usando términos y vocabulario específicos.</li>
+<li>La corrección gramatical, la corrección ortográfica y la presentación de la respuesta se valorarán con <span class="math inline">0.1\,p</span> puntos, el 10 % de la puntuación de la pregunta: 0.05 puntos en una pregunta de 0.50 y 0.10 en una de 1.00. (Esta puntuación es el mínimo que marca el RD 534/2024). Si un problema incluye dos preguntas de texto, la regla se aplica a cada una por separado. Los correctores solo contabilizarán los errores gramaticales y ortográficos básicos y notorios siguientes: falta de concordancia entre sujeto y verbo; acentuación incorrecta (en castellano) y palabras mal escritas. Los <span class="math inline">0.1\,p</span> puntos se asignarán completos si la respuesta es inteligible, responde a lo solicitado en el enunciado y hay un máximo de tres errores ortográficos o gramaticales (un error gramatical u ortográfico repetido contabilizará como un error), aunque su contenido no sea correcto. No se asignarán puntos en otros casos. En los exámenes que indique el servicio universitario de apoyo que corresponden a personas con necesidades especiales como dislexia, la corrección gramatical, la corrección ortográfica y la presentación no se revisará. Se corregirá el contenido de la respuesta con los criterios generales y específicos de la pregunta (se tendrá una valoración de cero a <span class="math inline">0.9\,p</span> puntos) y la puntuación obtenida multiplicada por <span class="math inline">10/9</span> será la puntuación de la respuesta.</li>
+</ol>
+<p><strong>Ejemplo de aplicación.</strong> Problema de 2.50 puntos con una pregunta de texto de 0.50 puntos dentro de un apartado de 1.00.</p>
+<p>La Estación Espacial Internacional (ISS), de masa <span class="math inline">m = 4.2 \cdot 10^{5}\ \mathrm{kg}</span>, describe una órbita aproximadamente circular a una altura media <span class="math inline">h = 340\ \mathrm{km}</span> sobre la superficie terrestre. Considera la Tierra esférica, de radio <span class="math inline">R_T</span> y masa <span class="math inline">M_T</span> (tabla de constantes), y toma el infinito como origen de la energía potencial gravitatoria.</p>
+<ul>
+<li><strong>a)</strong> Deduce, identificando la fuerza centrípeta con la atracción gravitatoria, la expresión de la velocidad orbital de un satélite en órbita circular, y calcula la velocidad y el periodo de la ISS. <em>(1.00 puntos)</em></li>
+<li><strong>b1)</strong> Calcula el peso de la ISS en su órbita y su energía mecánica. <em>(0.50 puntos)</em></li>
+<li><strong>b2)</strong> Explica qué significa el signo de la energía mecánica para el movimiento de la ISS. <em>(0.50 puntos; pregunta de texto: 0.45 de contenido y 0.05 de texto)</em></li>
+<li><strong>c)</strong> Aplica la tercera ley de Kepler a la ISS y a la Luna (<span class="math inline">d = 3.8 \cdot 10^{5}\ \mathrm{km}</span>) para determinar el periodo orbital de la Luna en días, y valora si el resultado es coherente con la duración del mes. <em>(0.50 puntos)</em></li>
+</ul>
+<p>Resultado de b1, como referencia: con <span class="math inline">r = R_T + h = 6.71 \cdot 10^{6}\ \mathrm{m}</span>, <span class="math inline">P = G M_T m / r^2 \approx 3.7 \cdot 10^{6}\ \mathrm{N}</span> y <span class="math inline">E_m = -G M_T m / (2r) \approx -1.25 \cdot 10^{13}\ \mathrm{J}</span>.</p>
+<p>Cuatro respuestas al apartado b2 y su calificación:</p>
+<ol type="1">
+<li><strong>Correcta y bien escrita.</strong> «La energía mecánica es negativa, lo que indica que la ISS está ligada al campo gravitatorio de la Tierra: no tiene energía suficiente para alejarse hasta el infinito y describe una órbita cerrada. Para escapar necesitaría recibir al menos <span class="math inline">1.25 \cdot 10^{13}\ \mathrm{J}</span>.» Contenido correcto (0.45) y texto sin errores (0.05): <strong>0.50</strong>.</li>
+<li><strong>Correcta, con cuatro errores.</strong> «La <em>energia</em> mecánica es negativa, lo que <em>indican</em> que la ISS <em>esta</em> ligada al campo gravitatorio de la Tierra: no tiene energía <em>sufiziente</em> para alejarse hasta el infinito y describe una órbita cerrada.» Errores: <em>energia</em> y <em>esta</em> (acentuación), <em>indican</em> (concordancia) y <em>sufiziente</em> (palabra mal escrita); son cuatro, más del máximo de tres. Contenido correcto (0.45); texto, 0: <strong>0.45</strong>.</li>
+<li><strong>Errónea, pero bien escrita.</strong> «El signo negativo indica que la ISS está perdiendo energía mecánica, por lo que su órbita se va reduciendo y acabará cayendo hacia la Tierra.» El contenido es erróneo: confunde el signo con una pérdida de energía; en la órbita la energía mecánica se conserva, y el signo indica que el sistema está ligado (0). El texto es inteligible, no tiene errores y responde a lo que se pregunta (0.05): <strong>0.05</strong>.</li>
+<li><strong>Errónea y mal escrita.</strong> «Signo negativo significa que la ISS <em>van</em> hacia abajo porque la gravedad es negativa y por eso la <em>enrgia</em> se resta, <em>i</em> cae <em>ala</em> tierra.» Errores: <em>van</em> (concordancia), <em>enrgia</em>, <em>i</em> y <em>ala</em> (palabras mal escritas); son cuatro. Contenido erróneo (0) y texto, 0: <strong>0</strong>.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Respuesta a b2</th>
+<th style="text-align: center;">Contenido (0.45)</th>
+<th style="text-align: center;">Texto (0.05)</th>
+<th style="text-align: center;">Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">1. Correcta, bien escrita</td>
+<td style="text-align: center;">0.45</td>
+<td style="text-align: center;">0.05</td>
+<td style="text-align: center;">0.50</td>
+</tr>
+<tr>
+<td style="text-align: left;">2. Correcta, cuatro errores</td>
+<td style="text-align: center;">0.45</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0.45</td>
+</tr>
+<tr>
+<td style="text-align: left;">3. Errónea, bien escrita</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0.05</td>
+<td style="text-align: center;">0.05</td>
+</tr>
+<tr>
+<td style="text-align: left;">4. Errónea, mal escrita</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+</tr>
+</tbody>
+</table>
+<p>Si el alumno del caso 2 tuviera dislexia acreditada, no se revisaría el texto: su contenido, 0.45, multiplicado por <span class="math inline">10/9</span>, daría 0.50.</p>
+
+</article>
+</main>
+<footer class="ft">
+  <div class="wrap ft-grid">
+    <div class="ft-col ft-what"><div class="kick"><span class="l-eu" lang="eu">Zer da Lantegia</span><span class="l-es" lang="es">Qué es el Lantegia</span></div><p class="l-eu" lang="eu">Fisikako <span class="tip coord" tabindex="0">EHU-Koordinazioaren<span class="tip-box" role="tooltip">Koordinatzaileak: Asier Lopez-Eiguren eta J. M. Igartua · EHUko Fisika Saila</span></span> lan-paketea Batxilergoko irakasleentzat: 2027ko azterketaren egitura eta arauak, lan-oinarriak, azterketa-ereduak, orientabideak eta irakurgaiak. Ebazpenik gabe, oraingoz.</p><p class="l-es" lang="es">Material de trabajo de la <span class="tip coord" tabindex="0">Coordinación-EHU<span class="tip-box" role="tooltip">Coordinadores: Asier Lopez-Eiguren y J. M. Igartua · Departamento de Física, EHU</span></span> de Física para el profesorado de Bachillerato: la estructura y las reglas del examen de 2027, las bases de trabajo, los exámenes modelo, las orientaciones y las lecturas. Sin soluciones, por ahora.</p>
+      <div class="ft-box"><div><span class="l-eu" lang="eu">Fisikako <span class="tip coord" tabindex="0">EHU-Koordinazioa<span class="tip-box" role="tooltip">Koordinatzaileak: Asier Lopez-Eiguren eta J. M. Igartua · EHUko Fisika Saila</span></span> · USaP 2027</span><span class="l-es" lang="es"><span class="tip coord" tabindex="0">Coordinación-EHU<span class="tip-box" role="tooltip">Coordinadores: Asier Lopez-Eiguren y J. M. Igartua · Departamento de Física, EHU</span></span> de Física · USaP 2027</span></div><a href="mailto:use.10-fisika_koord@ehu.eus">use.10-fisika_koord@ehu.eus</a></div></div>
+    <div class="ft-col"><div class="kick"><span class="l-eu" lang="eu">Edukia</span><span class="l-es" lang="es">Contenido</span></div><ul><li><a href="index.html"><span class="l-eu" lang="eu">Hasiera</span><span class="l-es" lang="es">Inicio</span></a></li><li><a href="azterketa.html"><span class="l-eu" lang="eu">Azterketa</span><span class="l-es" lang="es">Examen</span></a></li><li><a href="orientabideak.html"><span class="l-eu" lang="eu">Orientabideak</span><span class="l-es" lang="es">Orientaciones</span></a></li><li><a href="oinarriak.html"><span class="l-eu" lang="eu">Lan-oinarriak</span><span class="l-es" lang="es">Bases</span></a></li><li><a href="ereduak/index.html"><span class="l-eu" lang="eu">Ereduak</span><span class="l-es" lang="es">Modelos</span></a></li><li><a href="irakurgaiak.html"><span class="l-eu" lang="eu">Irakurgaiak</span><span class="l-es" lang="es">Lecturas</span></a></li><li><a href="iturriak.html"><span class="l-eu" lang="eu">Iturriak</span><span class="l-es" lang="es">Fuentes</span></a></li><li><a href="berriak.html"><span class="l-eu" lang="eu">Berriak</span><span class="l-es" lang="es">Noticias</span></a></li><li><a href="iruzkinak.html"><span class="l-eu" lang="eu">Iruzkinak</span><span class="l-es" lang="es">Comentarios</span></a></li><li><a href="eguneraketak.html"><span class="l-eu" lang="eu">Eguneraketak</span><span class="l-es" lang="es">Actualizaciones</span></a></li><li><a href="proposamenak.html"><span class="l-eu" lang="eu">Irakasleen proposamenak</span><span class="l-es" lang="es">Propuestas del profesorado</span></a></li></ul></div>
+    <div class="ft-col"><div class="kick"><span class="l-eu" lang="eu">Erreferentziak</span><span class="l-es" lang="es">Referencias</span></div><ul><li><a href="https://jmigartua.github.io/usap-fisica-2027/"><span class="l-eu" lang="eu">Bileraren aurkezpena</span><span class="l-es" lang="es">Presentación de la reunión</span> ↗</a></li><li><a href="pdf/anexo.pdf"><span class="l-eu" lang="eu">Eranskina (PDF)</span><span class="l-es" lang="es">Anexo (PDF)</span></a></li><li><a href="orientabideak.html"><span class="l-eu" lang="eu"><span class="tip coord" tabindex="0">EHU-Koordinazioaren<span class="tip-box" role="tooltip">Koordinatzaileak: Asier Lopez-Eiguren eta J. M. Igartua · EHUko Fisika Saila</span></span> orientabideak</span><span class="l-es" lang="es">Orientaciones de la <span class="tip coord" tabindex="0">Coordinación-EHU<span class="tip-box" role="tooltip">Coordinadores: Asier Lopez-Eiguren y J. M. Igartua · Departamento de Física, EHU</span></span></span></a></li></ul></div>
+    <div class="ft-col"><div class="kick"><span class="l-eu" lang="eu">Egoera</span><span class="l-es" lang="es">Estado</span></div><p class="l-eu" lang="eu">Dokumentu bizia: irakasleen ekarpenekin zabaltzen da.</p><p class="l-es" lang="es">Documento vivo: se amplía con las aportaciones del profesorado.</p><p><a href="eguneraketak.html"><span class="l-eu" lang="eu">Azken eguneraketa: 2026ko abenduaren 9a</span><span class="l-es" lang="es">Última actualización: 9 de diciembre de 2026</span></a></p></div>
+  </div>
+  <div class="wrap ft-bot"><span class="l-eu" lang="eu">© 2026 Fisikako <span class="tip coord" tabindex="0">EHU-Koordinazioa<span class="tip-box" role="tooltip">Koordinatzaileak: Asier Lopez-Eiguren eta J. M. Igartua · EHUko Fisika Saila</span></span> · USaP</span><span class="l-es" lang="es">© 2026 <span class="tip coord" tabindex="0">Coordinación-EHU<span class="tip-box" role="tooltip">Coordinadores: Asier Lopez-Eiguren y J. M. Igartua · Departamento de Física, EHU</span></span> de Física · USaP</span></div>
+</footer>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<script defer src="assets/site.js?v=84be752ea7"></script>
+</body>
+</html>
